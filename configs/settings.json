@@ -1,0 +1,52 @@
+{
+  "canvas": {
+    "width": 2148,
+    "height": 2700,
+    "resolution_mode": "2k_hd",
+    "background_color": "#F4ECE1",
+    "text_dark_color": "#1C1917",
+    "accent_color": "#A53F29",
+    "divider_color": "#231F20",
+    "brand_sub_color": "#736E69"
+  },
+  "storage": {
+    "date_format": "%Y-%m/%d",
+    "content_base_dir": "post-automation/content",
+    "temp_dir": "post-automation/temp",
+    "image_name_format": "{date}-{number}.png",
+    "external_icons_dir": "D:/Work/Marketing/Icon"
+  },
+  "typography": {
+    "font_title": "post-automation/assets/fonts/Mali-Bold.ttf",
+    "font_accent": "post-automation/assets/fonts/Mali-Bold.ttf",
+    "font_body": "post-automation/assets/fonts/Mali-SemiBold.ttf",
+    "font_brand_sub": "post-automation/assets/fonts/Mali-Bold.ttf",
+    "font_footer": "post-automation/assets/fonts/Mali-SemiBold.ttf",
+    "sizes": {
+      "title": 150,
+      "accent": 225,
+      "body": 115,
+      "brand_sub": 70,
+      "footer": 58
+    },
+    "fallback_font": "C:/Windows/Fonts/comicbd.ttf"
+  },
+  "layout": {
+    "title_y": 240,
+    "accent_y": 440,
+    "brand_y": 820,
+    "body_y_start": 1240,
+    "body_line_spacing": 130,
+    "baseline_divider_y": 2485,
+    "divider_margin_x": 220,
+    "footer_margin_x": 220,
+    "divider_width": 5,
+    "character_target_height": 780,
+    "footer_y": 2542,
+    "footer_icon_height": 62
+  },
+  "branding": {
+    "author_handle": "@minhkwan",
+    "footer_save_text": "Lưu lại"
+  }
+}

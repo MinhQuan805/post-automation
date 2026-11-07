@@ -1,0 +1,105 @@
+{
+  "post_id": "post_02_crm_retention",
+  "date": "2026-11-08",
+  "title": "Bí mật giữ chân khách hàng (Minh Kwan Style)",
+  "author": "@minhkwan",
+  "caption": "Chi phí tìm 1 khách hàng mới đắt gấp 5 lần giữ chân 1 khách hàng cũ.\n\nKhách hàng hiếm khi rời bỏ bạn vì đối thủ bán rẻ hơn. Họ rời đi vì cảm giác mình bị lãng quên ngay sau khi thanh toán.\n\nSản phẩm tốt chỉ giúp bạn có đơn hàng đầu tiên. Nhưng sự gắn kết và trải nghiệm liền mạch mới là thứ mang lại dòng tiền trọn đời.\n\n6 slide này là chìa khóa giữ chân khách hàng của các thương hiệu hàng đầu.\nLưu lại & theo dõi kênh để nhận bài học thực chiến mỗi ngày.\n\n#kinhdoanh #crm #marketing #startup #ai",
+  "slides": [
+    {
+      "slide_number": 1,
+      "type": "cover",
+      "slug": "cover_khach_hang_trung_thanh",
+      "title": "Khách hàng trung thành",
+      "accent": "Không mua vì giảm giá",
+      "cover_trio": {
+        "left": "post-automation/assets/celebrities/steve_jobs_cutout.png",
+        "right": "post-automation/assets/celebrities/elon_musk_tuxedo_cutout.png",
+        "center": "post-automation/assets/characters/posts/post_02_crm_retention/06_cta_follow.png",
+        "left_h": 600,
+        "right_h": 600,
+        "center_h": 500,
+        "left_x": 140
+      }
+    },
+    {
+      "slide_number": 2,
+      "type": "content",
+      "slug": "apple_he_sinh_thai",
+      "title": "Bán cho người dùng Apple",
+      "accent": "hệ sinh thái",
+      "brand": {
+        "type": "apple",
+        "label": "Apple"
+      },
+      "body": [
+        "Họ không mua một chiếc máy mới.",
+        "Họ mua sự liền mạch không bao giờ muốn rời đi."
+      ],
+      "character_file": "02_apple_laptop.png"
+    },
+    {
+      "slide_number": 3,
+      "type": "content",
+      "slug": "hubspot_su_ro_rang",
+      "title": "Bán cho người quản lý",
+      "accent": "sự rõ ràng",
+      "brand": {
+        "type": "hubspot",
+        "label": "HubSpot"
+      },
+      "body": [
+        "Họ không mua phần mềm lưu dữ liệu.",
+        "Họ mua cảm giác làm chủ dòng doanh thu."
+      ],
+      "character_file": "03_hubspot_crm.png"
+    },
+    {
+      "slide_number": 4,
+      "type": "content",
+      "slug": "skool_bo_lac",
+      "title": "Bán cho người học",
+      "accent": "bộ lạc đồng điệu",
+      "brand": {
+        "type": "skool",
+        "label": "Skool"
+      },
+      "body": [
+        "Họ không mua những video bài giảng.",
+        "Họ mua cảm giác thuộc về một cộng đồng cùng chí hướng."
+      ],
+      "character_file": "04_skool_community.png"
+    },
+    {
+      "slide_number": 5,
+      "type": "content",
+      "slug": "cham_soc_sau_ban",
+      "title": "Khách hàng rời đi",
+      "accent": "khi bị lãng quên",
+      "brand": {
+        "type": "message",
+        "label": "Quan tâm sau bán"
+      },
+      "body": [
+        "Khách hàng hiếm khi rời đi vì đối thủ rẻ hơn.",
+        "Họ rời đi vì cảm giác mình không còn quan trọng."
+      ],
+      "character_file": "05_aftercare_care.png"
+    },
+    {
+      "slide_number": 6,
+      "type": "cta",
+      "slug": "cta_giu_chan_khach_hang",
+      "title": "Giữ chân khách hàng",
+      "accent": "Là vũ khí bí mật",
+      "brand": {
+        "type": "follow",
+        "label": "Follow"
+      },
+      "body": [
+        "Tìm khách mới đắt gấp 5 lần giữ khách cũ.",
+        "Lưu lại & theo dõi kênh để học kinh doanh mỗi ngày."
+      ],
+      "character_file": "06_cta_follow.png"
+    }
+  ]
+}

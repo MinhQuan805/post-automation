@@ -1,0 +1,101 @@
+{
+  "sam_altman": {
+    "name": "Sam Altman",
+    "file": "sam_altman.jpg",
+    "path": "post-automation/assets/celebrities/sam_altman.jpg",
+    "niche": "Tech, AI, OpenAI, ChatGPT",
+    "hook_role": "Vị thế công nghệ, làn sóng AI",
+    "cutout_file": "sam_altman_cutout.png",
+    "cutout_path": "post-automation/assets/celebrities/sam_altman_cutout.png"
+  },
+  "elon_musk": {
+    "name": "Elon Musk",
+    "file": "elon_musk.jpg",
+    "path": "post-automation/assets/celebrities/elon_musk.jpg",
+    "niche": "Đột phá, Tốc độ, Tesla, SpaceX, xAI",
+    "hook_role": "Tư duy điên rồ, làm việc cường độ cao",
+    "cutout_file": "elon_musk_cutout.png",
+    "cutout_path": "post-automation/assets/celebrities/elon_musk_cutout.png"
+  },
+  "steve_jobs": {
+    "name": "Steve Jobs",
+    "file": "steve_jobs.jpg",
+    "path": "post-automation/assets/celebrities/steve_jobs.jpg",
+    "niche": "Sản phẩm, Thẩm mỹ, Apple, Tối giản",
+    "hook_role": "Bán tầm nhìn, thiết kế đỉnh cao",
+    "cutout_file": "steve_jobs_cutout.png",
+    "cutout_path": "post-automation/assets/celebrities/steve_jobs_cutout.png"
+  },
+  "jensen_huang": {
+    "name": "Jensen Huang",
+    "file": "jensen_huang.jpg",
+    "path": "post-automation/assets/celebrities/jensen_huang.jpg",
+    "niche": "NVIDIA, Chip AI, Doanh thu tỷ đô",
+    "hook_role": "Bậc thầy thời cơ, hạ tầng AI",
+    "cutout_file": "jensen_huang_cutout.png",
+    "cutout_path": "post-automation/assets/celebrities/jensen_huang_cutout.png"
+  },
+  "mark_zuckerberg": {
+    "name": "Mark Zuckerberg",
+    "file": "mark_zuckerberg.jpg",
+    "path": "post-automation/assets/celebrities/mark_zuckerberg.jpg",
+    "niche": "Meta, Thuật toán, Phân phối, Mạng xã hội",
+    "hook_role": "Chiếm lĩnh thị trường, tối ưu giữ chân",
+    "cutout_file": "mark_zuckerberg_cutout.png",
+    "cutout_path": "post-automation/assets/celebrities/mark_zuckerberg_cutout.png"
+  },
+  "jonah_hill": {
+    "name": "Jonah Hill (Wolf of Wall Street)",
+    "file": "jonah_hill.jpg",
+    "path": "post-automation/assets/celebrities/jonah_hill.jpg",
+    "niche": "Kiếm tiền, Bán hàng, Sói Già Phố Wall",
+    "hook_role": "Business ideas that always work (Oliver style)",
+    "cutout_file": "jonah_hill_cutout.png",
+    "cutout_path": "post-automation/assets/celebrities/jonah_hill_cutout.png"
+  },
+  "leonardo_dicaprio": {
+    "name": "Leonardo DiCaprio",
+    "file": "leonardo_dicaprio.jpg",
+    "path": "post-automation/assets/celebrities/leonardo_dicaprio.jpg",
+    "niche": "Nghệ thuật chốt Sale, Đẳng cấp, Quyền lực",
+    "hook_role": "Sự tự tin, thôi miên khách hàng",
+    "cutout_file": "leonardo_dicaprio_cutout.png",
+    "cutout_path": "post-automation/assets/celebrities/leonardo_dicaprio_cutout.png"
+  },
+  "warren_buffett": {
+    "name": "Warren Buffett",
+    "file": "warren_buffett.jpg",
+    "path": "post-automation/assets/celebrities/warren_buffett.jpg",
+    "niche": "Đầu tư, Tích sản, Lãi kép, Bền vững",
+    "hook_role": "Tư duy dài hạn, sự kiên nhẫn",
+    "cutout_file": "warren_buffett_cutout.png",
+    "cutout_path": "post-automation/assets/celebrities/warren_buffett_cutout.png"
+  },
+  "cillian_murphy": {
+    "name": "Cillian Murphy (Thomas Shelby)",
+    "file": "cillian_murphy.jpg",
+    "path": "post-automation/assets/celebrities/cillian_murphy.jpg",
+    "niche": "Kỷ luật, Lạnh lùng, Chiến lược, Peaky Blinders",
+    "hook_role": "Tập trung thầm lặng, tâm lý học hành vi",
+    "cutout_file": "cillian_murphy_cutout.png",
+    "cutout_path": "post-automation/assets/celebrities/cillian_murphy_cutout.png"
+  },
+  "keanu_reeves": {
+    "name": "Keanu Reeves (John Wick)",
+    "file": "keanu_reeves.jpg",
+    "path": "post-automation/assets/celebrities/keanu_reeves.jpg",
+    "niche": "Chuyên nghiệp, Kiên định, Bất khả chiến bại",
+    "hook_role": "Nói ít làm nhiều, hành động thực tế",
+    "cutout_file": "keanu_reeves_cutout.png",
+    "cutout_path": "post-automation/assets/celebrities/keanu_reeves_cutout.png"
+  },
+  "mrbeast": {
+    "name": "MrBeast (Jimmy Donaldson)",
+    "file": "mrbeast.png",
+    "path": "post-automation/assets/celebrities/mrbeast.png",
+    "niche": "Viral, Giữ chân người xem, Content Creator",
+    "hook_role": "Bí quyết thuật toán, ý tưởng triệu view",
+    "cutout_file": "mrbeast_cutout.png",
+    "cutout_path": "post-automation/assets/celebrities/mrbeast_cutout.png"
+  }
+}

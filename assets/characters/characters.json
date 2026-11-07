@@ -1,0 +1,56 @@
+{
+  "character_name": "minhkwan",
+  "style": "16_bit_pixel_art",
+  "outfit": "grey hoodie, dark charcoal shorts, white sneakers, black hair",
+  "companion": "grey british shorthair cat",
+  "poses": {
+    "1": {
+      "file": "sample 1.png",
+      "action": "crouching_petting_cat",
+      "mood": "friendly, caring",
+      "best_for": "community, care, welcome, support, parents"
+    },
+    "2": {
+      "file": "sample 2.png",
+      "action": "standing_idle",
+      "mood": "calm, observant, confident",
+      "best_for": "introduction, casual list, general business"
+    },
+    "3": {
+      "file": "sample 3.png",
+      "action": "mirror_flexing_buff_reflection",
+      "mood": "confident, ambitious, strong",
+      "best_for": "strength, fitness, Gymshark, empowerment"
+    },
+    "4": {
+      "file": "sample 4.png",
+      "action": "pointing_up_eureka",
+      "mood": "excited, teaching, smart",
+      "best_for": "tips, key insight, core rule, aha moment"
+    },
+    "5": {
+      "file": "sample 5.png",
+      "action": "smiling_waving_highfive_cat",
+      "mood": "joyful, friendly, engaging",
+      "best_for": "CTA, greeting, saying goodbye, follow call"
+    },
+    "6": {
+      "file": "sample 6.png",
+      "action": "holding_mirror_for_girl_sparkles",
+      "mood": "beauty, confidence, empowering",
+      "best_for": "women, beauty, Glossier, self-love"
+    },
+    "7": {
+      "file": "sample 7.png",
+      "action": "sleeping_in_bed_with_cat",
+      "mood": "peaceful, restful, relaxed",
+      "best_for": "sleep, passive income, calm, stress relief, Uber Eats"
+    },
+    "8": {
+      "file": "sample 8.png",
+      "action": "assembling_lego_rocket_blocks",
+      "mood": "playful, imaginative, dreaming",
+      "best_for": "kids, dreams, LEGO, imagination"
+    }
+  }
+}

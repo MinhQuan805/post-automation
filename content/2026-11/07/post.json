@@ -1,0 +1,162 @@
+{
+  "post_id": "post_01_selling_feelings",
+  "date": "2026-11-07",
+  "title": "Bán cảm xúc thay vì tính năng (Minh Kwan Style)",
+  "author": "@minhkwan",
+  "caption": "Khách hàng không mua tính năng của bạn. Họ mua phiên bản tốt hơn của chính mình khi sở hữu nó.\n\nĐàn ông mua sự tự tin. Phụ nữ mua sự trẻ trung. Cha mẹ mua sự an tâm cho con cái. Người bận rộn mua thời gian nghỉ ngơi.\n\nThay đổi góc nhìn này, bạn sẽ biến mọi sản phẩm từ 'bình thường' thành thứ khách hàng không thể cưỡng lại.\n\n10 slide phân tích tâm lý bán hàng thực chiến.\nLưu lại & theo dõi kênh để học kinh doanh mỗi ngày.\n\n#kinhdoanh #marketing #startup #banhang #tamly",
+  "slides": [
+    {
+      "slide_number": 1,
+      "type": "cover",
+      "slug": "cover_y_tuong_kinh_doanh",
+      "title": "Ý tưởng kinh doanh",
+      "accent": "luôn luôn hiệu quả",
+      "celebrity": "jonah_hill",
+      "celebrity_file": "post-automation/assets/celebrities/jonah_hill_cutout.png"
+    },
+    {
+      "slide_number": 2,
+      "type": "content",
+      "slug": "dan_ong_suc_manh",
+      "title": "Bán cho đàn ông",
+      "accent": "sức mạnh",
+      "brand": {
+        "type": "gymshark",
+        "label": "Gymshark"
+      },
+      "body": [
+        "Họ không mua phòng gym.",
+        "Họ mua cảm giác mạnh mẽ."
+      ],
+      "character_file": "02_dan_ong.png"
+    },
+    {
+      "slide_number": 3,
+      "type": "content",
+      "slug": "phu_nu_sac_dep",
+      "title": "Bán cho phụ nữ",
+      "accent": "sắc đẹp",
+      "brand": {
+        "type": "glossier",
+        "label": "Glossier"
+      },
+      "body": [
+        "Họ không mua mỹ phẩm.",
+        "Họ mua cảm giác xinh đẹp."
+      ],
+      "character_file": "03_phu_nu.png"
+    },
+    {
+      "slide_number": 4,
+      "type": "content",
+      "slug": "tre_em_uoc_mo",
+      "title": "Bán cho trẻ em",
+      "accent": "ước mơ",
+      "brand": {
+        "type": "lego",
+        "label": "Lego"
+      },
+      "body": [
+        "Trẻ con không mua những mảnh nhựa.",
+        "Trẻ con mua cả một thế giới mới."
+      ],
+      "character_file": "04_tre_em.png"
+    },
+    {
+      "slide_number": 5,
+      "type": "content",
+      "slug": "cha_me_an_tam",
+      "title": "Bán cho cha mẹ",
+      "accent": "an tâm",
+      "brand": {
+        "type": "volvo",
+        "label": "Volvo"
+      },
+      "body": [
+        "Họ không mua chiếc xe.",
+        "Họ mua sự an toàn cho con cái khi về nhà."
+      ],
+      "character_file": "05_cha_me.png"
+    },
+    {
+      "slide_number": 6,
+      "type": "content",
+      "slug": "nguoi_co_don_tinh_yeu",
+      "title": "Bán cho người cô đơn",
+      "accent": "tình yêu",
+      "brand": {
+        "type": "hinge",
+        "label": "Hinge"
+      },
+      "body": [
+        "Họ không mua một ứng dụng.",
+        "Họ mua cơ hội tìm thấy một nửa của mình."
+      ],
+      "character_file": "06_nguoi_co_don.png"
+    },
+    {
+      "slide_number": 7,
+      "type": "content",
+      "slug": "nguoi_ban_ron_tien_loi",
+      "title": "Bán cho người bận rộn",
+      "accent": "tiện lợi",
+      "brand": {
+        "type": "uber-eats",
+        "label": "Uber Eats"
+      },
+      "body": [
+        "Họ không mua thức ăn.",
+        "Họ mua sự thảnh thơi không cần rời ghế sofa."
+      ],
+      "character_file": "07_nguoi_ban_ron.png"
+    },
+    {
+      "slide_number": 8,
+      "type": "content",
+      "slug": "nguoi_tham_vong_vi_the",
+      "title": "Bán cho người tham vọng",
+      "accent": "vị thế",
+      "brand": {
+        "type": "rolex",
+        "label": "Rolex"
+      },
+      "body": [
+        "Họ không mua chiếc đồng hồ.",
+        "Họ mua sự công nhận rằng họ đã thành công."
+      ],
+      "character_file": "08_nguoi_tham_vong.png"
+    },
+    {
+      "slide_number": 9,
+      "type": "content",
+      "slug": "chu_doanh_nghiep_khach_hang",
+      "title": "Bán cho chủ doanh nghiệp",
+      "accent": "khách hàng",
+      "brand": {
+        "type": "claude",
+        "label": "Claude"
+      },
+      "body": [
+        "Họ không mua công nghệ AI.",
+        "Họ mua chiếc điện thoại reo chuông không ngừng nghỉ."
+      ],
+      "character_file": "09_chu_doanh_nghiep.png"
+    },
+    {
+      "slide_number": 10,
+      "type": "cta",
+      "slug": "cta_huong_dan",
+      "title": "BÌNH LUẬN",
+      "accent": "\"HƯỚNG DẪN\"",
+      "brand": {
+        "type": "skool",
+        "label": "Skool"
+      },
+      "body": [
+        "Để nhận thử thách 7 ngày kinh doanh bằng AI",
+        "(hoàn toàn miễn phí)"
+      ],
+      "character_file": "10_cta.png"
+    }
+  ]
+}

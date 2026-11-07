@@ -1,0 +1,16 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Temporary scratch and draft files
+temp/*
+!temp/.gitkeep
+.temp/
+*.tmp
+*.log
+
+# Environment
+.venv/
+env/
+venv/
