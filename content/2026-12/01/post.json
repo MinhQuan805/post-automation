@@ -1,0 +1,166 @@
+{
+  "post_id": "post_20261129_3_vibe_coding_open_source",
+  "date": "2026-12-01",
+  "title": "Vibe coding hay dùng Open Source?",
+  "author": "@minhkwan",
+  "format": "format_2",
+  "caption": "Dành cả tháng để tự vibe code một hệ thống CRM từ con số 0 thường tốn nhiều công sức hơn bạn nghĩ.\n\nThay vì viết lại từ đầu hoặc gồng mình trả phí thuê bao hàng tháng, bạn có thể lấy một nền tảng Open Source, chạy thử quy trình thật rồi chỉ code thêm phần còn thiếu.\n\nBạn đang ưu tiên tự build, mua SaaS hay tự host Open Source?\n\n#minhkwan #vibecoding #opensource #crm #vps",
+  "slides": [
+    {
+      "slide_number": 1,
+      "type": "cover",
+      "title_lines": [
+        [
+          [
+            "Vibe Coding ",
+            "#1C1917"
+          ],
+          [
+            "hay",
+            "#A53F29"
+          ]
+        ],
+        [
+          [
+            "Open ",
+            "#1C1917"
+          ],
+          [
+            "Source?",
+            "#A53F29"
+          ]
+        ]
+      ],
+      "icon_row": [
+        "github",
+        "docker",
+        "claude",
+        "notion"
+      ],
+      "cover_trio": {
+        "left": "post-automation/assets/celebrities/sam_altman_cutout.png",
+        "right": "post-automation/assets/celebrities/dario_amodei_cutout.png",
+        "center": "post-automation/assets/characters/library/poses/07-confident.png",
+        "left_h": 680,
+        "right_h": 680,
+        "center_h": 530,
+        "grounded": true,
+        "bottom_offset": 20
+      }
+    },
+    {
+      "slide_number": 2,
+      "type": "content",
+      "title": "1. Cái bẫy tự code lại",
+      "accent": "Tốn 1 tháng cho thứ mua 5 phút",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "table",
+        "columns": [
+          "Quy mô",
+          "Khả thi Vibe Code",
+          "Thực tế"
+        ],
+        "rows": [
+          [
+            "Landing Page, App nhỏ",
+            "Khả thi",
+            "Làm nhanh gọn"
+          ],
+          [
+            "Hệ thống lớn (CRM)",
+            "Rất khó",
+            "Dễ kẹt bảo trì"
+          ]
+        ]
+      },
+      "body": [
+        "Tự dựng CRM từ đầu rất tốn sức, kể cả khi có team dev giỏi."
+      ],
+      "character_file": "post-automation/assets/characters/library/expressions/05-frustrated.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 3,
+      "type": "content",
+      "title": "2. Áp lực phí thuê bao",
+      "accent": "SaaS tiện nhưng tốn mỗi tháng",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "bar_chart",
+        "items": [
+          {
+            "label": "Chi phí SaaS lặp lại",
+            "value": 85
+          },
+          {
+            "label": "Tự host Open Source",
+            "value": 30
+          }
+        ],
+        "max": 100,
+        "unit": "%"
+      },
+      "body": [
+        "Nhiều phần mềm trả phí đều có lựa chọn Open Source miễn phí."
+      ],
+      "character_file": "post-automation/assets/characters/library/finance/03-expense.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 4,
+      "type": "content",
+      "title": "3. Công thức tối ưu nhất",
+      "accent": "Open Source + Code phần thiếu",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "process",
+        "items": [
+          {
+            "step": "1",
+            "label": "Lấy CRM Open Source"
+          },
+          {
+            "step": "2",
+            "label": "Chạy thử quy trình bán"
+          },
+          {
+            "step": "3",
+            "label": "Code thêm chỗ thiếu"
+          }
+        ]
+      },
+      "body": [
+        "Sau đó chạy thử trên VPS để tối ưu chi phí vận hành dài hạn."
+      ],
+      "character_file": "post-automation/assets/characters/library/learn-programming/09-deploy.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 5,
+      "type": "cta",
+      "format": "format_2",
+      "title": "Đừng phát minh lại bánh xe",
+      "accent": "Tận dụng Open Source có sẵn",
+      "graphic_height": 360,
+      "graphic": {
+        "type": "list_cards",
+        "items": [
+          {
+            "label": "Chỉ vibe code phần đặc thù còn thiếu",
+            "icon": "target"
+          },
+          {
+            "label": "Chủ động dữ liệu và giảm phí thuê bao",
+            "icon": "proof"
+          }
+        ]
+      },
+      "body": [
+        "Lưu lại để áp dụng cho hệ thống tiếp theo của bạn."
+      ],
+      "character_file": "post-automation/assets/characters/library/poses/05-thumbs-up.png",
+      "character_h": 850
+    }
+  ]
+}

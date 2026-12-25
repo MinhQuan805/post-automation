@@ -1,0 +1,180 @@
+{
+  "post_id": "post_20261129_5_5_du_an_ai_cuoi_tuan",
+  "date": "2026-12-03",
+  "title": "5 Dự án AI nên thử làm trong 1 cuối tuần",
+  "author": "@minhkwan",
+  "format": "format_2",
+  "caption": "Xem hàng chục video hướng dẫn không giúp bạn giỏi AI bằng việc tự tay giải quyết nhu cầu hằng ngày của chính mình.\n\nChỉ cần dành một cuối tuần dựng từ Life Dashboard đến Kho tri thức cá nhân, bạn sẽ hiểu ngay cách nối AI vào dữ liệu thật.\n\nTrong 5 dự án này, bạn muốn bắt tay vào cái nào đầu tiên?\n\n#minhkwan #ai #secondbrain #productivity #automation",
+  "slides": [
+    {
+      "slide_number": 1,
+      "type": "cover",
+      "title": "5 Dự án AI",
+      "accent": "Làm xong trong 1 cuối tuần",
+      "title_y": 440,
+      "accent_y": 800,
+      "show_underline": true,
+      "character_file": "post-automation/assets/characters/library/solopreneur-life/03-focus.png",
+      "character_h": 1020,
+      "bottom_offset": 15
+    },
+    {
+      "slide_number": 2,
+      "type": "content",
+      "title": "1. Bảng điều khiển cuộc sống",
+      "accent": "Tóm tắt kế hoạch mỗi sáng",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "mind_map",
+        "center": "Life Dashboard",
+        "branches": [
+          "Lịch trình",
+          "Email",
+          "To-do list",
+          "Bản tin sáng"
+        ]
+      },
+      "body": [
+        "Nối AI với dữ liệu hằng ngày để tự gửi kế hoạch đầu giờ sáng."
+      ],
+      "character_file": "post-automation/assets/characters/library/data-analytics/04-dashboard.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 3,
+      "type": "content",
+      "title": "2. Bộ não thứ hai",
+      "accent": "Tra cứu giấy tờ trong 3 giây",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "process",
+        "items": [
+          {
+            "step": "1",
+            "label": "Gom giấy tờ"
+          },
+          {
+            "step": "2",
+            "label": "AI đọc thư mục"
+          },
+          {
+            "step": "3",
+            "label": "Hỏi đáp tức thì"
+          }
+        ]
+      },
+      "body": [
+        "Không còn cảnh lục tung thư mục khi cần tìm lại giấy tờ cũ."
+      ],
+      "character_file": "post-automation/assets/characters/library/knowledge-management/02-organize.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 4,
+      "type": "content",
+      "title": "3. Trợ lý tổng kết ngày",
+      "accent": "Review mỗi tối, chỉnh mỗi tuần",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "timeline",
+        "items": [
+          {
+            "when": "Mỗi tối",
+            "label": "Hỏi việc ổn / chưa ổn"
+          },
+          {
+            "when": "Cuối tuần",
+            "label": "Tổng hợp điểm cần sửa"
+          },
+          {
+            "when": "Tuần mới",
+            "label": "Cải thiện lịch trình"
+          }
+        ]
+      },
+      "body": [
+        "Duy trì thói quen phản tư đều đặn mà không tốn sức ghi chép."
+      ],
+      "character_file": "post-automation/assets/characters/library/solopreneur-life/09-weekly-review.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 5,
+      "type": "content",
+      "title": "4. Bộ nhận diện thương hiệu",
+      "accent": "Đồng bộ màu sắc & font chữ",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "process",
+        "items": [
+          {
+            "step": "1",
+            "label": "Gửi bài viết mẫu"
+          },
+          {
+            "step": "2",
+            "label": "Chọn màu & font"
+          },
+          {
+            "step": "3",
+            "label": "Web, Social, Mail"
+          }
+        ]
+      },
+      "body": [
+        "Giữ hình ảnh chuyên nghiệp, nhất quán trên mọi kênh."
+      ],
+      "character_file": "post-automation/assets/characters/library/ai/08-visual.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 6,
+      "type": "content",
+      "title": "5. Kho lưu trữ kiến thức",
+      "accent": "Lục lại mọi thứ đã xem",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "mind_map",
+        "center": "Kho Tri Thức",
+        "branches": [
+          "Sách hay",
+          "Bài báo",
+          "Video YouTube",
+          "Tìm theo ý"
+        ]
+      },
+      "body": [
+        "Quên tên sách hay ý chính? Chỉ cần hỏi, AI sẽ lục ra ngay."
+      ],
+      "character_file": "post-automation/assets/characters/library/knowledge-management/04-search.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 7,
+      "type": "cta",
+      "format": "format_2",
+      "title": "Học AI bằng cách làm thật",
+      "accent": "Chọn 1 dự án cho cuối tuần",
+      "graphic_height": 360,
+      "graphic": {
+        "type": "list_cards",
+        "items": [
+          {
+            "label": "Bắt đầu từ nhu cầu cá nhân hằng ngày",
+            "icon": "target"
+          },
+          {
+            "label": "Lưu lại 5 ý tưởng để thực hành dần",
+            "icon": "proof"
+          }
+        ]
+      },
+      "body": [
+        "Lưu lại để cuối tuần này mở máy lên làm thử ngay."
+      ],
+      "character_file": "post-automation/assets/me.png",
+      "character_h": 1100,
+      "bottom_offset": 0
+    }
+  ]
+}

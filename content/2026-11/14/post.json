@@ -1,0 +1,176 @@
+{
+  "post_id": "post_02_crm_4_cot_solo_founder",
+  "date": "2026-11-14",
+  "title": "Bảng CRM 4 cột cho Solo Founder",
+  "author": "@minhkwan",
+  "format": "format_2",
+  "caption": "Khách hỏi giá xong, bạn có quên nhắn lại sau 48 giờ?\n\n70% khách hàng không từ chối vì chê dịch vụ. Họ rời đi vì bạn im lặng quá lâu. Một người làm thì chưa cần CRM tiền triệu, bạn chỉ cần một bảng 4 cột để không một khách hàng nào bị rơi.\n\nLưu lại bài viết để dựng bảng này vào sáng mai.\n\n#minhkwan #crm #businesssystem #solopreneur #salespipeline",
+  "slides": [
+    {
+      "slide_number": 1,
+      "type": "cover",
+      "title": "Khách hỏi giá xong",
+      "accent": "Bạn quên nhắn lại sau 48h?",
+      "title_y": 440,
+      "accent_y": 800,
+      "show_underline": true,
+      "cover_trio": {
+        "left": "post-automation/assets/celebrities/steve_jobs_cutout.png",
+        "right": "post-automation/assets/celebrities/warren_buffett_cutout.png",
+        "center": "post-automation/assets/characters/library/customer-research/08-objection.png",
+        "left_h": 680,
+        "right_h": 680,
+        "center_h": 650,
+        "left_x": 140,
+        "grounded": false,
+        "bottom_offset": 20
+      }
+    },
+    {
+      "slide_number": 2,
+      "type": "content",
+      "title": "1. Vì sao mất khách?",
+      "accent": "Im lặng quá lâu",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "timeline",
+        "items": [
+          {
+            "when": "Ngày 1",
+            "label": "Hỏi giá"
+          },
+          {
+            "when": "Ngày 2",
+            "label": "Chờ đợi"
+          },
+          {
+            "when": "Ngày 3",
+            "label": "Chọn bên khác"
+          }
+        ]
+      },
+      "body": [
+        "Khách rời đi vì cảm giác mình bị lãng quên."
+      ],
+      "character_file": "post-automation/assets/characters/library/customer-research/07-drop-off.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 3,
+      "type": "content",
+      "title": "2. Sai lầm phổ biến",
+      "accent": "Vội mua CRM cồng kềnh",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "bar_chart",
+        "items": [
+          {
+            "label": "Nhập dữ liệu",
+            "value": 80
+          },
+          {
+            "label": "Chăm sóc thật",
+            "value": 20
+          }
+        ],
+        "max": 100,
+        "unit": "%"
+      },
+      "body": [
+        "Quá nhiều nút bấm, dùng 1 tuần rồi bỏ xó."
+      ],
+      "character_file": "post-automation/assets/characters/library/business-system/05-bottleneck.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 4,
+      "type": "content",
+      "title": "3. Bảng 4 cột tinh gọn",
+      "accent": "Dựng trên Sheet hoặc Notion",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "process",
+        "items": [
+          {
+            "step": "1",
+            "label": "Mới hỏi"
+          },
+          {
+            "step": "2",
+            "label": "Đã báo giá"
+          },
+          {
+            "step": "3",
+            "label": "Follow-up"
+          },
+          {
+            "step": "4",
+            "label": "Đang làm"
+          }
+        ]
+      },
+      "body": [
+        "Chỉ cần biết: Khách này đang ở bước nào?"
+      ],
+      "character_file": "post-automation/assets/characters/library/business-system/01-process-map.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 5,
+      "type": "content",
+      "title": "4. Cột tạo ra tiền",
+      "accent": "Tập trung vào Cột 3",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "table",
+        "columns": [
+          "Tình trạng",
+          "Hành động",
+          "Kết quả"
+        ],
+        "rows": [
+          [
+            "Im lặng 48h",
+            "Nhắn hỏi thăm",
+            "Cứu 30% đơn"
+          ],
+          [
+            "Chưa rõ nhu cầu",
+            "Gọi 15 phút",
+            "Rõ kỳ vọng"
+          ]
+        ]
+      },
+      "body": [
+        "70% khách không từ chối, họ chỉ đang bận."
+      ],
+      "character_file": "post-automation/assets/characters/library/customer-research/09-insight.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 6,
+      "type": "cta",
+      "title": "5 phút mỗi sáng",
+      "accent": "Không ai bị bỏ quên",
+      "graphic_height": 420,
+      "graphic": {
+        "type": "list_cards",
+        "items": [
+          {
+            "label": "Mở bảng, nhìn cột Follow-up",
+            "icon": "calendar"
+          },
+          {
+            "label": "Gửi 1 tin nhắn chăm sóc đúng lúc",
+            "icon": "handoff"
+          }
+        ]
+      },
+      "body": [
+        "Tạo ngay 4 cột này vào sáng mai để giữ khách."
+      ],
+      "character_file": "post-automation/assets/characters/library/business-system/08-dashboard.png",
+      "character_h": 600
+    }
+  ]
+}

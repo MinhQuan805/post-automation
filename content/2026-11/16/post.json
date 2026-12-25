@@ -1,0 +1,165 @@
+{
+  "post_id": "post_04_vu_khi_ngam_solopreneur",
+  "date": "2026-11-16",
+  "title": "5 Vũ khí ngầm giúp 1 người làm việc như team 5 người",
+  "author": "@minhkwan",
+  "format": "format_2",
+  "caption": "Người làm việc 1 mình kiếm 10k$/tháng không cày 14 tiếng mỗi ngày. Họ dựng các mắt xích tự động chạy ngầm ngay cả khi đang ngủ.\n\nĐừng cố làm việc chăm chỉ hơn khi bạn có thể dùng đòn bẩy công nghệ.\n\nLưu lại 5 mắt xích này để xây dựng cỗ máy kinh doanh 1 người.\n\n#minhkwan #solopreneur #automation #businesssystems #worksmart",
+  "slides": [
+    {
+      "slide_number": 1,
+      "type": "cover",
+      "title": "5 Vũ khí ngầm",
+      "accent": "1 người làm bằng team 5 người",
+      "title_y": 440,
+      "accent_y": 800,
+      "show_underline": true,
+      "character_file": "post-automation/assets/characters/library/solopreneur-life/03-focus.png",
+      "character_h": 1020,
+      "bottom_offset": 15
+    },
+    {
+      "slide_number": 2,
+      "type": "content",
+      "title": "1. Nghịch lý quy mô",
+      "accent": "Cày 14h vs Dựng hệ thống",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "bar_chart",
+        "items": [
+          {
+            "label": "Cày cuốc thủ công",
+            "value": 20
+          },
+          {
+            "label": "Hệ thống tự động",
+            "value": 90
+          }
+        ],
+        "max": 100,
+        "unit": " đòn bẩy"
+      },
+      "body": [
+        "Người làm một mình giỏi không bán sức lấy tiền."
+      ],
+      "character_file": "post-automation/assets/characters/library/solopreneur-life/04-context-switch.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 3,
+      "type": "content",
+      "title": "2. So sánh thực tế",
+      "accent": "Đơn độc vs Có đòn bẩy",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "table",
+        "columns": [
+          "Khâu làm việc",
+          "Làm thủ công",
+          "Tự động hóa"
+        ],
+        "rows": [
+          [
+            "Tiếp nhận lead",
+            "Chat tay từng người",
+            "Form tự lọc & xếp lịch"
+          ],
+          [
+            "Gửi báo giá",
+            "Soạn lại từ đầu",
+            "Mẫu chuẩn tự điền giá"
+          ]
+        ]
+      },
+      "body": [
+        "Cắt bỏ thao tác thừa là cách nhân đôi năng suất."
+      ],
+      "character_file": "post-automation/assets/characters/library/business-system/01-process-map.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 4,
+      "type": "content",
+      "title": "3. Ba mắt xích ngầm",
+      "accent": "Tự chạy 24/7 không cần bạn",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "process",
+        "items": [
+          {
+            "step": "1",
+            "label": "Hứng lead 24/7"
+          },
+          {
+            "step": "2",
+            "label": "Tự lọc nhu cầu"
+          },
+          {
+            "step": "3",
+            "label": "Tự chốt lịch họp"
+          }
+        ]
+      },
+      "body": [
+        "Khách hàng được phục vụ ngay cả khi bạn đang ngủ."
+      ],
+      "character_file": "post-automation/assets/characters/library/automation/01-trigger.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 5,
+      "type": "content",
+      "title": "4. Khi bạn nghỉ ngơi",
+      "accent": "Dòng việc vẫn tiếp diễn",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "timeline",
+        "items": [
+          {
+            "when": "22h đêm",
+            "label": "Khách điền form"
+          },
+          {
+            "when": "22h01",
+            "label": "Lịch họp tự tạo"
+          },
+          {
+            "when": "8h sáng",
+            "label": "Bạn vào việc"
+          }
+        ]
+      },
+      "body": [
+        "Tự do thực sự là khi hệ thống tự vận hành."
+      ],
+      "character_file": "post-automation/assets/characters/library/automation/09-ai-automation.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 6,
+      "type": "cta",
+      "title": "Xây cỗ máy 1 người",
+      "accent": "Bắt đầu từ khâu nghẽn nhất",
+      "graphic_height": 360,
+      "graphic": {
+        "type": "list_cards",
+        "items": [
+          {
+            "label": "Tự động hóa khâu tiếp nhận khách trước",
+            "icon": "target"
+          },
+          {
+            "label": "Chuẩn hóa quy trình trước khi thuê thêm người",
+            "icon": "handoff"
+          }
+        ]
+      },
+      "body": [
+        "Lưu lại bài viết để từng bước dựng hệ thống."
+      ],
+      "character_file": "post-automation/assets/me.png",
+      "character_h": 1100,
+      "bottom_offset": 0
+    }
+  ]
+}

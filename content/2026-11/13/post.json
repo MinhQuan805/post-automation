@@ -1,0 +1,172 @@
+{
+  "post_id": "post_01_nghich_ly_cong_cu",
+  "date": "2026-11-13",
+  "title": "Càng cài nhiều app, việc càng dồn lại",
+  "author": "@minhkwan",
+  "format": "format_2",
+  "caption": "Bạn không thiếu app quản lý tốt hơn. Bạn chỉ đang tốn thời gian để phục vụ công cụ.\n\nMỗi lần đổi app, não mất thêm năng lượng chọn chỗ lưu trước khi kịp bắt tay vào làm việc thật. Một hệ thống tốt không đo bằng độ xịn, mà đo bằng thời gian từ ý tưởng đến hành động.\n\nSáng nay bạn mở bao nhiêu app để bắt đầu ngày làm việc?\n\nLưu lại bài viết nếu bạn cần dọn dẹp lại hệ thống của mình.\n\n#minhkwan #productivity #solopreneur #worksmart #systems",
+  "slides": [
+    {
+      "slide_number": 1,
+      "type": "cover",
+      "title": "Càng cài nhiều app",
+      "accent": "Việc càng dồn lại",
+      "title_y": 440,
+      "accent_y": 800,
+      "show_underline": true,
+      "cover_trio": {
+        "left": "post-automation/assets/celebrities/steve_jobs_cutout.png",
+        "right": "post-automation/assets/celebrities/sam_altman_cutout.png",
+        "center": "post-automation/assets/characters/library/solopreneur-life/02-overload.png",
+        "left_h": 680,
+        "right_h": 680,
+        "center_h": 650,
+        "left_x": 140,
+        "grounded": false,
+        "bottom_offset": 20
+      }
+    },
+    {
+      "slide_number": 2,
+      "type": "content",
+      "title": "1. Kịch bản quen thuộc",
+      "accent": "Setup thì lâu, bỏ thì sớm",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "timeline",
+        "items": [
+          {
+            "when": "Chủ Nhật",
+            "label": "Setup 4 tiếng"
+          },
+          {
+            "when": "Thứ Tư",
+            "label": "Bỏ xó Notion"
+          },
+          {
+            "when": "Thứ Sáu",
+            "label": "Lại chat Zalo"
+          }
+        ]
+      },
+      "body": [
+        "Ý tưởng mới lại lưu tạm vào Zalo Gửi cho tôi."
+      ],
+      "character_file": "post-automation/assets/characters/library/solopreneur-life/04-context-switch.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 3,
+      "type": "content",
+      "title": "2. Chi phí trạm dừng",
+      "accent": "Não mất năng lượng phân vân",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "bar_chart",
+        "items": [
+          {
+            "label": "Chọn chỗ lưu",
+            "value": 75
+          },
+          {
+            "label": "Làm việc thật",
+            "value": 25
+          }
+        ],
+        "max": 100,
+        "unit": "%"
+      },
+      "body": [
+        "Mất năng lượng trước khi kịp bắt tay vào làm việc."
+      ],
+      "character_file": "post-automation/assets/characters/library/solopreneur-life/02-overload.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 4,
+      "type": "content",
+      "title": "3. Giảm trạm dừng",
+      "accent": "Thay vì đổi công cụ",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "table",
+        "columns": [
+          "Tiêu chí",
+          "Nhiều app",
+          "Tinh gọn"
+        ],
+        "rows": [
+          [
+            "Thao tác",
+            "4-5 bước",
+            "1 bước"
+          ],
+          [
+            "Tâm lý",
+            "Nhanh nản",
+            "Làm ngay"
+          ]
+        ]
+      },
+      "body": [
+        "Năng suất tăng khi bạn giảm trạm trung chuyển."
+      ],
+      "character_file": "post-automation/assets/characters/library/solopreneur-life/03-focus.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 5,
+      "type": "content",
+      "title": "4. Quy tắc 3 điểm chạm",
+      "accent": "Hệ thống tinh gọn cho 1 người",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "process",
+        "items": [
+          {
+            "step": "1",
+            "label": "Ghi nhanh"
+          },
+          {
+            "step": "2",
+            "label": "Thả vào lịch"
+          },
+          {
+            "step": "3",
+            "label": "Tối đa 3 việc"
+          }
+        ]
+      },
+      "body": [
+        "Đường đi càng ngắn, việc hoàn thành càng nhanh."
+      ],
+      "character_file": "post-automation/assets/characters/library/solopreneur-life/01-weekly-plan.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 6,
+      "type": "cta",
+      "title": "Trước khi cài app mới",
+      "accent": "Kiểm tra 2 câu hỏi",
+      "graphic_height": 420,
+      "graphic": {
+        "type": "list_cards",
+        "items": [
+          {
+            "label": "Ghi 1 task mất dưới 5 giây không?",
+            "icon": "calendar"
+          },
+          {
+            "label": "Quy trình duy trì 30 ngày được không?",
+            "icon": "target"
+          }
+        ]
+      },
+      "body": [
+        "Sáng nay bạn đang mở mấy app để làm việc?"
+      ],
+      "character_file": "post-automation/assets/characters/library/solopreneur-life/08-rest.png",
+      "character_h": 600
+    }
+  ]
+}

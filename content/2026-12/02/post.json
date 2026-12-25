@@ -1,0 +1,157 @@
+{
+  "post_id": "post_20261129_4_5_buoc_lam_app_dau_tien",
+  "date": "2026-12-02",
+  "title": "5 Bước làm app đầu tiên chưa cần biết code",
+  "author": "@minhkwan",
+  "format": "format_2",
+  "caption": "Rào cản lớn nhất khi chưa biết code không phải là kỹ thuật, mà là ôm đồm quá nhiều tính năng ngay từ ngày đầu.\n\nChỉ cần đi theo đúng 5 bước: chọn vấn đề nhỏ, tham khảo mẫu sẵn, mô tả cho AI Agent và nâng cấp từng phần một.\n\nBạn đang ấp ủ ý tưởng app nhỏ nào muốn thử nghiệm tuần này?\n\n#minhkwan #vibecoding #claudecode #ai #buildinpublic",
+  "slides": [
+    {
+      "slide_number": 1,
+      "type": "cover",
+      "title": "Chưa biết code?",
+      "accent": "5 Bước làm app đầu tiên",
+      "title_y": 440,
+      "accent_y": 800,
+      "show_underline": true,
+      "character_file": "post-automation/assets/characters/library/product-mvp/03-prototype.png",
+      "character_h": 1020,
+      "bottom_offset": 15
+    },
+    {
+      "slide_number": 2,
+      "type": "content",
+      "title": "Bước 1 & 2: Chuẩn bị",
+      "accent": "Bài toán nhỏ + Tham khảo mẫu",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "process",
+        "items": [
+          {
+            "step": "1",
+            "label": "Chọn 1 vấn đề đủ nhỏ"
+          },
+          {
+            "step": "2",
+            "label": "Xem app đã có làm gì"
+          },
+          {
+            "step": "3",
+            "label": "Chốt phần muốn đưa vào"
+          }
+        ]
+      },
+      "body": [
+        "Bắt đầu đủ nhỏ để sớm có bản đầu tiên dùng thử ngay."
+      ],
+      "character_file": "post-automation/assets/characters/library/product-mvp/01-problem.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 3,
+      "type": "content",
+      "title": "Bước 3: Nhập yêu cầu",
+      "accent": "Dùng Codex hoặc Claude Code",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "mind_map",
+        "center": "Prompt Rõ",
+        "branches": [
+          "App làm gì?",
+          "Dùng thế nào?",
+          "Đầu vào",
+          "Kết quả"
+        ]
+      },
+      "body": [
+        "Nói rõ mục đích app và luồng bạn muốn thao tác trên thực tế."
+      ],
+      "character_file": "post-automation/assets/characters/library/ai/01-prompt.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 4,
+      "type": "content",
+      "title": "Bước 4: Dùng thử & Fix",
+      "accent": "Mô tả đúng 3 ý khi gặp lỗi",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "process",
+        "items": [
+          {
+            "step": "1",
+            "label": "Bạn vừa làm gì"
+          },
+          {
+            "step": "2",
+            "label": "Chuyện gì xảy ra"
+          },
+          {
+            "step": "3",
+            "label": "Kỳ vọng hoạt động"
+          }
+        ]
+      },
+      "body": [
+        "Tự dùng thử và báo AI sửa dứt điểm từng lỗi một."
+      ],
+      "character_file": "post-automation/assets/characters/library/learn-programming/04-debug.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 5,
+      "type": "content",
+      "title": "Bước 5: Nâng cấp dần",
+      "accent": "Mỗi lần một tính năng",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "timeline",
+        "items": [
+          {
+            "when": "Vòng 1",
+            "label": "Bản lõi chạy ổn"
+          },
+          {
+            "when": "Vòng 2",
+            "label": "Thêm 1 tính năng"
+          },
+          {
+            "when": "Vòng 3",
+            "label": "Test ổn rồi mới tiếp"
+          }
+        ]
+      },
+      "body": [
+        "Chia nhỏ ý tưởng là bí quyết giúp bạn vibe code không bị rối."
+      ],
+      "character_file": "post-automation/assets/characters/library/product-mvp/08-iterate.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 6,
+      "type": "cta",
+      "format": "format_2",
+      "title": "Có ý tưởng nhỏ?",
+      "accent": "Bắt đầu ngay cuối tuần này",
+      "graphic_height": 360,
+      "graphic": {
+        "type": "list_cards",
+        "items": [
+          {
+            "label": "Giữ phạm vi gọn, test từng tính năng",
+            "icon": "target"
+          },
+          {
+            "label": "Lưu lại 5 bước để mở ra làm theo",
+            "icon": "proof"
+          }
+        ]
+      },
+      "body": [
+        "Lưu lại để làm kim chỉ nam cho app đầu tay của bạn."
+      ],
+      "character_file": "post-automation/assets/characters/library/poses/06-high-five-cat.png",
+      "character_h": 850
+    }
+  ]
+}

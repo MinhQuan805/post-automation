@@ -7,6 +7,31 @@ description: Chiến lược tối ưu Slide Bìa Hook (Slide 1) cho Instagram C
 
 Skill chiến lược về **lựa chọn, biên tập và tối ưu hóa hình ảnh người nổi tiếng ở Slide Bìa (Slide 1 - Hook)** nhằm tối đa hóa tỷ lệ nhấp (CTR) và tỷ lệ dừng lướt tin (Stop-rate) trên Instagram.
 
+> [!IMPORTANT]
+> **YÊU CẦU TIÊN QUYẾT**: Bắt buộc đọc tài liệu `D:\Work\Marketing\Post & Carousel\post-automation\docs\Hệ thống Content.docx` *(hoặc `post-automation/docs/Hệ thống Content.docx`)* để nắm rõ hệ thống Hook, định vị thương hiệu Minh Kwan / TailorFlow và nguyên tắc chọn góc nhìn đối lập/chuyên gia trước khi ghép nối nhân vật nổi tiếng.
+
+> [!WARNING]
+> **QUY TẮC CHU KỲ LUÂN PHIÊN 5 BÀI (THE 5-POST CADENCE RULE) & ĐA DẠNG HÓA CELEB**:
+> 1. **Tần suất kiểm soát nghiêm ngặt: Đúng 1 trong 5 bài (20%)**:
+>    - Chỉ dùng Celeb cho **đúng 1 bài trong chu kỳ 5 bài** (khoảng 20%). 4 bài còn lại (80%) tập trung hoàn toàn vào thương hiệu cá nhân của **Minh Kwan & Mascot Pixel Art** theo nhịp luân phiên so le.
+> 2. **Bố Cục Bắt Buộc: Celeb Trio (2 Celebs 2 bên + Mascot trung tâm)**:
+>    - Khi dùng Celeb ở Slide 1 Bìa Hook, bắt buộc sử dụng **bố cục Celeb Trio**:
+>      * Celeb trái (720px, `left_x: 100`) + Celeb phải (720px, `right_x: 1400`) tạo hai cánh đối xứng, truyền dẫn uy tín (authority transfer).
+>      * Mascot Pixel Art ở giữa (550px, `center_x`), tiếp đất thanh thoát trên baseline (`grounded: true, bottom_offset: 20`).
+>      * Giữ khoảng thở rộng rãi (~200px) giữa mascot trung tâm và hai celeb hai bên, không dính chùm.
+> 3. **Nghiêm cấm lặp lại gương mặt (Chống lạm dụng Steve Jobs)**:
+>    - Tuyệt đối không lặp lại một gương mặt trong các bài liên tiếp. Phải xoay vòng đa dạng giữa các nhân vật công nghệ hàng đầu: *Sam Altman, Dario Amodei, Jensen Huang, Elon Musk, Mark Zuckerberg, Warren Buffett, Cillian Murphy, Keanu Reeves, Leonardo DiCaprio, Jonah Hill, MrBeast...*
+> 4. **Quy chuẩn Bìa KHÔNG dùng Celeb (4/5 bài - Luôn dùng Mascot Solo)**:
+>    - **QUY TẮC CỨNG**: **TUYỆT ĐỐI KHÔNG dùng mặt thật Minh Kwan (`me.png`) trên Slide 1**. Slide 1 luôn dùng nhân vật **Mascot Pixel Art Solo** (`1020px`) hoặc **Celeb Trio** (1/5 bài).
+>    - **Slide Cuối (CTA)**: Luân phiên giữa **Mascot Solo CTA (`850px`)** và **Mặt thật Minh Kwan Solo (`1100px`, `bottom_offset: 0`)** (xuất hiện thỉnh thoảng ~2/5 bài).
+>    - **Quy tắc Tần suất Luân Phiên 5 Bài**:
+>      * **Bài 1**: Slide 1 = Mascot Solo Hook (`1020px`) ➔ Slide Cuối = Mascot Solo CTA (`850px`).
+>      * **Bài 2**: Slide 1 = Mascot Solo Hook (`1020px`) ➔ Slide Cuối = Minh Kwan Solo CTA (`1100px`, `bottom_offset: 0`).
+>      * **Bài 3 (Celeb Trio)**: Slide 1 = Celeb Trio (2 Celebs 720px + Mascot giữa 550px) ➔ Slide Cuối = Mascot Solo CTA (`850px`).
+>      * **Bài 4**: Slide 1 = Mascot Solo Hook (`1020px`) ➔ Slide Cuối = Mascot Solo CTA (`850px`).
+>      * **Bài 5**: Slide 1 = Mascot Solo Hook (`1020px`) ➔ Slide Cuối = Minh Kwan Solo CTA (`1100px`, `bottom_offset: 0`).
+>    - **Quy chuẩn Mặt thật Minh Kwan (chỉ dùng cho Slide Cuối CTA)**: Dùng file `post-automation/assets/me.png` (ảnh sạch, sắc nét). Luôn luôn **100% SOLO**, tuyệt đối không ghép bất kỳ mascot nào trên người hay bên cạnh. Kích thước luôn đạt `1100px`, căn giữa và tiếp đất.
+
 ---
 
 ## 1. Tâm lý học Bìa Hook & Trọng Tâm 60% Nội Dung Script

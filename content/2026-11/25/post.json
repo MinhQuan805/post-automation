@@ -1,0 +1,141 @@
+{
+  "post_id": "post_20261125_5_loi_khuyen_lap_trinh_tuoi_18",
+  "date": "2026-11-25",
+  "title": "5 Lời khuyên lập trình ước biết từ năm 18 tuổi",
+  "author": "@minhkwan",
+  "format": "format_2",
+  "caption": "Biết gõ code nhanh không còn là lợi thế lớn nhất khi AI đã viết thay phần lớn cú pháp.\n\nĐiều tạo nên khác biệt ở tuổi 18 đến 25 là khả năng đọc hiểu kiến trúc ngầm, nắm vững hạ tầng hệ thống và tự tay giải quyết một bài toán thực tế.\n\nTrong 5 kỹ năng trên, bạn đang tập trung rèn kỹ năng nào trước?\n\n#minhkwan #laptrinh #ai #softwareengineer #systemdesign",
+  "slides": [
+    {
+      "slide_number": 1,
+      "type": "cover",
+      "title": "5 Lời khuyên Code",
+      "accent": "Ước biết từ năm 18 tuổi",
+      "title_y": 440,
+      "accent_y": 800,
+      "show_underline": true,
+      "character_file": "post-automation/assets/characters/library/learn-programming/01-study.png",
+      "character_h": 1020,
+      "bottom_offset": 15
+    },
+    {
+      "slide_number": 2,
+      "type": "content",
+      "title": "1. Code cùng AI",
+      "accent": "Tăng tốc, không phụ thuộc",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "process",
+        "items": [
+          {"step": "1", "label": "Claude Code / Codex"},
+          {"step": "2", "label": "Tăng tốc thực thi"},
+          {"step": "3", "label": "Giữ tư duy kiểm soát"}
+        ]
+      },
+      "body": [
+        "Dùng AI làm đòn bẩy, đừng để mất khả năng tự giải quyết."
+      ],
+      "character_file": "post-automation/assets/characters/library/ai/01-prompt.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 3,
+      "type": "content",
+      "title": "2. Đọc hiểu mã nguồn",
+      "accent": "Kỹ năng đắt giá nhất",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "bar_chart",
+        "items": [
+          {"label": "Tự gõ cú pháp", "value": 25},
+          {"label": "Đọc & hiểu luồng ngầm", "value": 95}
+        ],
+        "max": 100,
+        "unit": "%"
+      },
+      "body": [
+        "Nhảy vào dự án mới và hiểu nhanh cách mọi thứ vận hành."
+      ],
+      "character_file": "post-automation/assets/characters/library/learn-programming/04-debug.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 4,
+      "type": "content",
+      "title": "3. Hạ tầng hệ thống",
+      "accent": "Nền móng mở rộng dài hạn",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "mind_map",
+        "center": "Hạ tầng",
+        "branches": ["AWS", "Docker", "Database", "System Design"]
+      },
+      "body": [
+        "AI viết code dễ hơn, hạ tầng quyết định độ bền sản phẩm."
+      ],
+      "character_file": "post-automation/assets/characters/library/learn-programming/08-database.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 5,
+      "type": "content",
+      "title": "4. Tự tay xây dựng",
+      "accent": "Thoát vòng lặp tutorial",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "table",
+        "columns": ["Cách học", "Hành động", "Kết quả"],
+        "rows": [
+          ["Thụ động", "Xem video hướng dẫn", "Kẹt mãi ở lý thuyết"],
+          ["Thực chiến", "Build giải pháp từ số 0", "Làm chủ tư duy"]
+        ]
+      },
+      "body": [
+        "Chọn 1 vấn đề của chính bạn và tự làm bản hoàn chỉnh."
+      ],
+      "character_file": "post-automation/assets/characters/library/learn-programming/02-practice.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 6,
+      "type": "content",
+      "title": "5. Săn kỳ thực tập",
+      "accent": "Đường ngắn nhất vào nghề",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "process",
+        "items": [
+          {"step": "1", "label": "Hackathon & Job Fair"},
+          {"step": "2", "label": "Mở rộng kết nối"},
+          {"step": "3", "label": "Nhắn thẳng Founder"}
+        ]
+      },
+      "body": [
+        "Thực tập tốt là bước đệm nhanh nhất để có việc chính thức."
+      ],
+      "character_file": "post-automation/assets/characters/library/learn-programming/09-deploy.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 7,
+      "type": "cta",
+      "format": "format_2",
+      "title": "Code ít lại, hiểu sâu hơn",
+      "accent": "Bắt đầu dự án nhỏ hôm nay",
+      "graphic_height": 360,
+      "graphic": {
+        "type": "list_cards",
+        "items": [
+          {"label": "Đọc code mỗi ngày & nắm chắc hạ tầng", "icon": "proof"},
+          {"label": "Lưu lại lộ trình 5 bước để rèn luyện", "icon": "target"}
+        ]
+      },
+      "body": [
+        "Lưu lại để nhắc mình tập trung đúng kỹ năng lõi."
+      ],
+      "character_file": "post-automation/assets/me.png",
+      "character_h": 1100,
+      "bottom_offset": 0
+    }
+  ]
+}

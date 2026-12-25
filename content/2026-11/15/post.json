@@ -1,0 +1,171 @@
+{
+  "post_id": "post_03_tu_dong_hoa_lich_hen",
+  "date": "2026-11-15",
+  "title": "Đừng mất 6 tin nhắn chỉ để chốt 1 giờ hẹn",
+  "author": "@minhkwan",
+  "format": "format_2",
+  "caption": "Mai 2h được không em? - Mai bận, thứ 5 nhé? - Thứ 5 kín lịch rồi...\nMất 2 ngày trao đổi, cuộc hẹn vẫn chưa chốt và khách hàng đã nguội nhiệt huyết.\n\nTự động hóa không phải cái gì to tát. Nó bắt đầu từ việc cắt bỏ thời gian chờ đợi vô ích giữa hai bên.\n\nLưu bài viết lại để áp dụng quy trình 1 link này.\n\n#minhkwan #automation #calendly #calcom #workflow #productivity",
+  "slides": [
+    {
+      "slide_number": 1,
+      "type": "cover",
+      "title": "Đừng mất 6 tin nhắn",
+      "accent": "Chỉ để chốt 1 giờ hẹn online",
+      "title_y": 440,
+      "accent_y": 800,
+      "show_underline": true,
+      "cover_trio": {
+        "left": "post-automation/assets/celebrities/steve_jobs_cutout.png",
+        "right": "post-automation/assets/celebrities/dario_amodei_cutout.png",
+        "center": "post-automation/assets/characters/library/automation/04-schedule.png",
+        "left_h": 680,
+        "right_h": 680,
+        "center_h": 650,
+        "left_x": 140,
+        "grounded": false,
+        "bottom_offset": 20
+      }
+    },
+    {
+      "slide_number": 2,
+      "type": "content",
+      "title": "1. Độ trễ giao tiếp",
+      "accent": "Làm nguội cảm xúc khách hàng",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "timeline",
+        "items": [
+          {
+            "when": "Tin 1",
+            "label": "Hỏi giờ rảnh"
+          },
+          {
+            "when": "Tin 3",
+            "label": "Bị lệch lịch"
+          },
+          {
+            "when": "Tin 6",
+            "label": "Mất 2 ngày"
+          }
+        ]
+      },
+      "body": [
+        "Nhắn tin tay xếp lịch tốn giờ, không tạo ra tiền."
+      ],
+      "character_file": "post-automation/assets/characters/library/automation/08-error.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 3,
+      "type": "content",
+      "title": "2. Quy trình 1 đường link",
+      "accent": "Khách tự chọn trong 30 giây",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "process",
+        "items": [
+          {
+            "step": "1",
+            "label": "Gửi 1 link"
+          },
+          {
+            "step": "2",
+            "label": "Khách chọn giờ"
+          },
+          {
+            "step": "3",
+            "label": "Chốt ngay"
+          }
+        ]
+      },
+      "body": [
+        "Dùng Cal.com hoặc Calendly kết nối Google Calendar."
+      ],
+      "character_file": "post-automation/assets/characters/library/automation/01-trigger.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 4,
+      "type": "content",
+      "title": "3. Bộ lọc trước buổi họp",
+      "accent": "Sàng lọc nhu cầu tự động",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "table",
+        "columns": [
+          "Câu hỏi",
+          "Mục đích"
+        ],
+        "rows": [
+          [
+            "Vấn đề lớn nhất là gì?",
+            "Chuẩn bị giải pháp"
+          ],
+          [
+            "Ngân sách dự kiến?",
+            "Sàng lọc độ phù hợp"
+          ]
+        ]
+      },
+      "body": [
+        "Bạn bước vào họp với đầy đủ thông tin chuẩn bị trước."
+      ],
+      "character_file": "post-automation/assets/characters/library/automation/02-routing.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 5,
+      "type": "content",
+      "title": "4. Tự động hóa hoàn toàn",
+      "accent": "Từ link Meet đến email nhắc",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "process",
+        "items": [
+          {
+            "step": "1",
+            "label": "Tạo Meet"
+          },
+          {
+            "step": "2",
+            "label": "Gửi vé mời"
+          },
+          {
+            "step": "3",
+            "label": "Nhắc trước 2h"
+          }
+        ]
+      },
+      "body": [
+        "Không cần can thiệp, tỷ lệ có mặt tăng gấp đôi."
+      ],
+      "character_file": "post-automation/assets/characters/library/automation/03-integration.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 6,
+      "type": "cta",
+      "title": "Cắt bỏ thời gian chờ",
+      "accent": "Khâu nào làm bạn tốn giờ nhất?",
+      "graphic_height": 420,
+      "graphic": {
+        "type": "list_cards",
+        "items": [
+          {
+            "label": "Tạo 1 link lịch cá nhân miễn phí",
+            "icon": "calendar"
+          },
+          {
+            "label": "Cắt bỏ 5 tin nhắn hẹn giờ lặp lại",
+            "icon": "target"
+          }
+        ]
+      },
+      "body": [
+        "Lưu lại bài viết để tối ưu quy trình làm việc."
+      ],
+      "character_file": "post-automation/assets/characters/library/automation/09-ai-automation.png",
+      "character_h": 600
+    }
+  ]
+}

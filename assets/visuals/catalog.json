@@ -1,0 +1,1483 @@
+{
+  "time-allocation": {
+    "category": "charts",
+    "best_for": "So sánh thời gian dành cho từng việc",
+    "graphic": {
+      "type": "bar_chart",
+      "unit": " phút",
+      "max": 90,
+      "items": [
+        {
+          "label": "Việc chính",
+          "value": 60
+        },
+        {
+          "label": "Họp",
+          "value": 20
+        },
+        {
+          "label": "Email",
+          "value": 10
+        }
+      ]
+    }
+  },
+  "conversion-stages": {
+    "category": "charts",
+    "best_for": "Minh họa lượng người qua từng bước của phễu",
+    "graphic": {
+      "type": "bar_chart",
+      "unit": "%",
+      "max": 100,
+      "items": [
+        {
+          "label": "Ghé trang",
+          "value": 100
+        },
+        {
+          "label": "Xem demo",
+          "value": 42
+        },
+        {
+          "label": "Đăng ký",
+          "value": 18
+        },
+        {
+          "label": "Mua hàng",
+          "value": 7
+        }
+      ]
+    }
+  },
+  "brand-positioning": {
+    "category": "mind-maps",
+    "best_for": "Tóm tắt các thành phần của định vị",
+    "graphic": {
+      "type": "mind_map",
+      "center": "Định vị",
+      "branches": [
+        "Khách hàng",
+        "Nhu cầu",
+        "Khác biệt",
+        "Bằng chứng"
+      ]
+    }
+  },
+  "agent-components": {
+    "category": "mind-maps",
+    "best_for": "Giải thích cấu trúc của AI agent",
+    "graphic": {
+      "type": "mind_map",
+      "center": "AI agent",
+      "branches": [
+        "Mục tiêu",
+        "Công cụ",
+        "Bộ nhớ",
+        "Giới hạn"
+      ]
+    }
+  },
+  "before-after": {
+    "category": "tables",
+    "best_for": "So sánh hai trạng thái theo từng tiêu chí",
+    "graphic": {
+      "type": "table",
+      "columns": [
+        "Tiêu chí",
+        "Trước",
+        "Sau"
+      ],
+      "rows": [
+        [
+          "Nhập dữ liệu",
+          "Gõ tay",
+          "Đồng bộ"
+        ],
+        [
+          "Báo cáo",
+          "Cuối tuần",
+          "Mỗi ngày"
+        ],
+        [
+          "Theo dõi",
+          "Tìm lại",
+          "Có lịch sử"
+        ]
+      ]
+    }
+  },
+  "decision-checklist": {
+    "category": "tables",
+    "best_for": "Tóm tắt tiêu chí chọn công cụ",
+    "graphic": {
+      "type": "table",
+      "columns": [
+        "Tiêu chí",
+        "Câu hỏi"
+      ],
+      "rows": [
+        [
+          "Chi phí",
+          "Tổng phí mỗi tháng?"
+        ],
+        [
+          "Tích hợp",
+          "Có kết nối dữ liệu?"
+        ],
+        [
+          "Bàn giao",
+          "Ai vận hành tiếp?"
+        ]
+      ]
+    }
+  },
+  "launch-roadmap": {
+    "category": "timelines",
+    "best_for": "Tóm tắt mốc ra mắt theo tuần",
+    "graphic": {
+      "type": "timeline",
+      "items": [
+        {
+          "when": "Tuần 1",
+          "label": "Phỏng vấn"
+        },
+        {
+          "when": "Tuần 2",
+          "label": "Làm bản thử"
+        },
+        {
+          "when": "Tuần 3",
+          "label": "Mời dùng beta"
+        },
+        {
+          "when": "Tuần 4",
+          "label": "Ra mắt"
+        }
+      ]
+    }
+  },
+  "customer-onboarding": {
+    "category": "timelines",
+    "best_for": "Trình bày nhịp chăm sóc khách hàng mới",
+    "graphic": {
+      "type": "timeline",
+      "items": [
+        {
+          "when": "Ngày 1",
+          "label": "Chào mừng"
+        },
+        {
+          "when": "Ngày 3",
+          "label": "Hướng dẫn"
+        },
+        {
+          "when": "Ngày 7",
+          "label": "Hỏi phản hồi"
+        }
+      ]
+    }
+  },
+  "lead-handoff": {
+    "category": "processes",
+    "best_for": "Giải thích quy trình xử lý lead",
+    "graphic": {
+      "type": "process",
+      "items": [
+        {
+          "step": "1",
+          "label": "Nhận lead"
+        },
+        {
+          "step": "2",
+          "label": "Sàng lọc"
+        },
+        {
+          "step": "3",
+          "label": "Đặt lịch"
+        },
+        {
+          "step": "4",
+          "label": "Bàn giao"
+        }
+      ]
+    }
+  },
+  "content-workflow": {
+    "category": "processes",
+    "best_for": "Trình bày quy trình sản xuất nội dung",
+    "graphic": {
+      "type": "process",
+      "items": [
+        {
+          "step": "1",
+          "label": "Chọn ý"
+        },
+        {
+          "step": "2",
+          "label": "Soạn bản nháp"
+        },
+        {
+          "step": "3",
+          "label": "Duyệt"
+        },
+        {
+          "step": "4",
+          "label": "Đăng bài"
+        }
+      ]
+    }
+  },
+  "impact-effort": {
+    "category": "matrices",
+    "best_for": "Ưu tiên theo tác động và công sức từ thấp đến cao",
+    "graphic": {
+      "type": "matrix",
+      "axes": [
+        "Công sức →",
+        "Tác động ↑"
+      ],
+      "quadrants": [
+        "Làm ngay",
+        "Lên kế hoạch",
+        "Làm khi rảnh",
+        "Bỏ qua"
+      ]
+    }
+  },
+  "urgency-importance": {
+    "category": "matrices",
+    "best_for": "Phân loại việc theo độ gấp và mức quan trọng",
+    "graphic": {
+      "type": "matrix",
+      "axes": [
+        "Độ gấp →",
+        "Quan trọng ↑"
+      ],
+      "quadrants": [
+        "Lên lịch",
+        "Làm ngay",
+        "Bỏ qua",
+        "Ủy quyền"
+      ]
+    }
+  },
+  "checkbox": {
+    "category": "form-controls",
+    "best_for": "Đánh dấu nhiều việc hoặc tùy chọn",
+    "graphic": {
+      "type": "checkbox",
+      "items": [
+        "Chốt chủ đề",
+        "Viết bản nháp",
+        "Duyệt nội dung"
+      ],
+      "selected": 0,
+      "checked": [
+        0,
+        1
+      ]
+    }
+  },
+  "radio": {
+    "category": "form-controls",
+    "best_for": "Chọn đúng một phương án",
+    "graphic": {
+      "type": "radio",
+      "items": [
+        "Theo tháng",
+        "Theo năm",
+        "Dùng thử"
+      ],
+      "selected": 1
+    }
+  },
+  "toggle": {
+    "category": "form-controls",
+    "best_for": "Minh họa trạng thái bật và tắt",
+    "graphic": {
+      "type": "toggle",
+      "items": [
+        "Thông báo qua email",
+        "Báo cáo hằng tuần"
+      ],
+      "selected": 0
+    }
+  },
+  "dropdown": {
+    "category": "form-controls",
+    "best_for": "Danh sách có giá trị đang chọn",
+    "graphic": {
+      "type": "dropdown",
+      "items": [
+        "Tiếng Việt",
+        "English"
+      ],
+      "selected": 0
+    }
+  },
+  "input": {
+    "category": "form-controls",
+    "best_for": "Trường nhập một dòng",
+    "graphic": {
+      "type": "input",
+      "label": "Email công việc",
+      "value": "hello@example.com"
+    }
+  },
+  "search": {
+    "category": "form-controls",
+    "best_for": "Trường tìm kiếm",
+    "graphic": {
+      "type": "search",
+      "label": "Tìm trong thư viện",
+      "value": "Kịch bản ra mắt"
+    }
+  },
+  "textarea": {
+    "category": "form-controls",
+    "best_for": "Trường ghi chú dài",
+    "graphic": {
+      "type": "textarea",
+      "label": "Ghi chú",
+      "value": "Tóm tắt cuộc gọi với khách hàng"
+    }
+  },
+  "file-upload": {
+    "category": "form-controls",
+    "best_for": "Minh họa tên tệp đã tải lên",
+    "graphic": {
+      "type": "file_upload",
+      "label": "Tệp đính kèm",
+      "value": "brief-chien-dich.pdf"
+    }
+  },
+  "password": {
+    "category": "form-controls",
+    "best_for": "Minh họa giá trị được che",
+    "graphic": {
+      "type": "password",
+      "label": "Mật khẩu",
+      "value": "••••••••••"
+    }
+  },
+  "slider": {
+    "category": "form-controls",
+    "best_for": "Chọn giá trị trên một thang",
+    "graphic": {
+      "type": "slider",
+      "label": "Mức ưu tiên",
+      "value": 60
+    }
+  },
+  "button": {
+    "category": "actions",
+    "best_for": "Phân biệt thao tác chính và phụ",
+    "graphic": {
+      "type": "button",
+      "items": [
+        "Tiếp tục",
+        "Quay lại"
+      ],
+      "selected": 0
+    }
+  },
+  "segmented-control": {
+    "category": "actions",
+    "best_for": "Đổi chế độ xem",
+    "graphic": {
+      "type": "segmented_control",
+      "items": [
+        "Tuần",
+        "Tháng",
+        "Quý"
+      ],
+      "selected": 1
+    }
+  },
+  "chip": {
+    "category": "actions",
+    "best_for": "Minh họa bộ lọc theo chủ đề",
+    "graphic": {
+      "type": "chip",
+      "items": [
+        "Tất cả",
+        "Marketing",
+        "Vận hành"
+      ],
+      "selected": 1
+    }
+  },
+  "tabs": {
+    "category": "navigation",
+    "best_for": "Điều hướng giữa các nội dung liên quan",
+    "graphic": {
+      "type": "tabs",
+      "items": [
+        "Tổng quan",
+        "Hoạt động",
+        "Cài đặt"
+      ],
+      "selected": 0
+    }
+  },
+  "navbar": {
+    "category": "navigation",
+    "best_for": "Điều hướng chính của sản phẩm",
+    "graphic": {
+      "type": "navbar",
+      "items": [
+        "Trang chủ",
+        "Thư viện",
+        "Tài khoản"
+      ],
+      "selected": 1
+    }
+  },
+  "breadcrumb": {
+    "category": "navigation",
+    "best_for": "Cho thấy vị trí trong cấu trúc trang",
+    "graphic": {
+      "type": "breadcrumb",
+      "items": [
+        "Trang chủ",
+        "Dự án",
+        "Tài liệu"
+      ],
+      "selected": 2
+    }
+  },
+  "pagination": {
+    "category": "navigation",
+    "best_for": "Minh họa trang hiện tại",
+    "graphic": {
+      "type": "pagination",
+      "items": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "selected": 1
+    }
+  },
+  "stepper": {
+    "category": "navigation",
+    "best_for": "Cho thấy bước đang thực hiện",
+    "graphic": {
+      "type": "stepper",
+      "items": [
+        "Thông tin",
+        "Xác nhận",
+        "Hoàn tất"
+      ],
+      "selected": 1
+    }
+  },
+  "menu": {
+    "category": "navigation",
+    "best_for": "Minh họa danh sách điều hướng",
+    "graphic": {
+      "type": "menu",
+      "items": [
+        "Tổng quan",
+        "Báo cáo",
+        "Cài đặt"
+      ],
+      "selected": 1
+    }
+  },
+  "list": {
+    "category": "content",
+    "best_for": "Trình bày các mục theo hàng",
+    "graphic": {
+      "type": "list",
+      "items": [
+        "Ghi nhận ý tưởng",
+        "Chọn một hướng",
+        "Viết bản nháp"
+      ],
+      "selected": 0
+    }
+  },
+  "accordion": {
+    "category": "content",
+    "best_for": "Minh họa nhóm câu hỏi có thể mở",
+    "graphic": {
+      "type": "accordion",
+      "items": [
+        "Cách bắt đầu",
+        "Cách đổi gói",
+        "Cách liên hệ"
+      ],
+      "selected": 0
+    }
+  },
+  "badge": {
+    "category": "content",
+    "best_for": "Minh họa nhãn và trạng thái",
+    "graphic": {
+      "type": "badge",
+      "items": [
+        "Mới",
+        "Đang xử lý",
+        "Đã xong"
+      ],
+      "selected": 2
+    }
+  },
+  "alert": {
+    "category": "feedback",
+    "best_for": "Thông báo cần đọc",
+    "graphic": {
+      "type": "alert",
+      "title": "Kiểm tra quyền truy cập",
+      "detail": "Chọn người được xem tài liệu."
+    }
+  },
+  "toast": {
+    "category": "feedback",
+    "best_for": "Xác nhận nhanh sau thao tác",
+    "graphic": {
+      "type": "toast",
+      "title": "Đã lưu thay đổi",
+      "detail": "Bản mới đã sẵn sàng."
+    }
+  },
+  "tooltip": {
+    "category": "feedback",
+    "best_for": "Giải nghĩa một trường hoặc thao tác",
+    "graphic": {
+      "type": "tooltip",
+      "title": "Tỷ lệ mở",
+      "detail": "Số lượt mở chia cho số email đã gửi."
+    }
+  },
+  "dialog": {
+    "category": "feedback",
+    "best_for": "Minh họa quyết định cần xác nhận",
+    "graphic": {
+      "type": "dialog",
+      "title": "Xác nhận thay đổi",
+      "detail": "Bạn có thể xem lại trong lịch sử."
+    }
+  },
+  "empty-state": {
+    "category": "feedback",
+    "best_for": "Minh họa màn hình chưa có dữ liệu",
+    "graphic": {
+      "type": "empty_state",
+      "title": "Chưa có tài liệu",
+      "detail": "Tạo tài liệu đầu tiên để bắt đầu."
+    }
+  },
+  "kpi": {
+    "category": "content",
+    "best_for": "Nhấn một chỉ số và đơn vị",
+    "graphic": {
+      "type": "kpi",
+      "title": "42%",
+      "detail": "Tỷ lệ mở email"
+    }
+  },
+  "quote": {
+    "category": "content",
+    "best_for": "Trích một câu ngắn",
+    "graphic": {
+      "type": "quote",
+      "title": "Bắt đầu từ việc nhỏ.",
+      "detail": "Ghi chú sau buổi retrospectives"
+    }
+  },
+  "card": {
+    "category": "content",
+    "best_for": "Tóm tắt một mục nội dung",
+    "graphic": {
+      "type": "card",
+      "title": "Kế hoạch ra mắt",
+      "detail": "Bản phác thảo cho nhóm marketing."
+    }
+  },
+  "avatar": {
+    "category": "content",
+    "best_for": "Minh họa danh tính và vai trò",
+    "graphic": {
+      "type": "avatar",
+      "title": "Minh Kwan",
+      "detail": "Người phụ trách dự án"
+    }
+  },
+  "progress": {
+    "category": "feedback",
+    "best_for": "Thể hiện tiến độ hoàn thành",
+    "graphic": {
+      "type": "progress",
+      "label": "Đã hoàn thành",
+      "value": 68
+    }
+  },
+  "rating": {
+    "category": "feedback",
+    "best_for": "Thể hiện điểm đánh giá",
+    "graphic": {
+      "type": "rating",
+      "label": "Mức hài lòng",
+      "value": 80
+    }
+  },
+  "line-chart": {
+    "category": "charts",
+    "best_for": "Theo dõi xu hướng theo kỳ",
+    "graphic": {
+      "type": "line_chart",
+      "unit": "%",
+      "items": [
+        {
+          "label": "Tháng 1",
+          "value": 24
+        },
+        {
+          "label": "Tháng 2",
+          "value": 36
+        },
+        {
+          "label": "Tháng 3",
+          "value": 32
+        },
+        {
+          "label": "Tháng 4",
+          "value": 46
+        }
+      ]
+    }
+  },
+  "donut-chart": {
+    "category": "charts",
+    "best_for": "Minh họa tỷ trọng giữa các nhóm",
+    "graphic": {
+      "type": "donut_chart",
+      "unit": "%",
+      "items": [
+        {
+          "label": "Tìm kiếm",
+          "value": 48
+        },
+        {
+          "label": "Giới thiệu",
+          "value": 30
+        },
+        {
+          "label": "Email",
+          "value": 22
+        }
+      ]
+    }
+  },
+  "funnel": {
+    "category": "charts",
+    "best_for": "So sánh lượng còn lại ở từng bước",
+    "graphic": {
+      "type": "funnel",
+      "unit": "",
+      "items": [
+        {
+          "label": "Ghé trang",
+          "value": 800
+        },
+        {
+          "label": "Đăng ký",
+          "value": 360
+        },
+        {
+          "label": "Dùng thử",
+          "value": 180
+        },
+        {
+          "label": "Mua hàng",
+          "value": 74
+        }
+      ]
+    }
+  },
+  "spinner": {
+    "category": "feedback",
+    "best_for": "Báo tác vụ đang chạy",
+    "graphic": {
+      "type": "spinner",
+      "label": "Đang tạo báo cáo"
+    }
+  },
+  "skeleton": {
+    "category": "feedback",
+    "best_for": "Gợi hình bố cục trong lúc chờ dữ liệu",
+    "graphic": {
+      "type": "skeleton",
+      "label": "Đang tải nội dung"
+    }
+  },
+  "separator": {
+    "category": "content",
+    "best_for": "Chia hai phần nội dung",
+    "graphic": {
+      "type": "separator",
+      "label": "Ghi chú thêm"
+    }
+  },
+  "carousel": {
+    "category": "media",
+    "best_for": "Minh họa dãy ảnh có mục đang xem",
+    "graphic": {
+      "type": "carousel",
+      "items": [
+        "Trang bìa",
+        "Bản demo",
+        "Kết quả"
+      ],
+      "selected": 1
+    }
+  },
+  "gallery": {
+    "category": "media",
+    "best_for": "Trình bày bố cục thư viện hình",
+    "graphic": {
+      "type": "gallery",
+      "items": [
+        "Hình sản phẩm",
+        "Góc cận",
+        "Chi tiết"
+      ]
+    }
+  },
+  "annotated-interface": {
+    "category": "compositions",
+    "best_for": "Chú thích chi tiết trên ảnh",
+    "graphic": {
+      "type": "annotated_image",
+      "image": "assets/screenshots/post_03_github_repos/01_superpowers.png",
+      "notes": [
+        {
+          "x": 0.47,
+          "y": 0.34,
+          "label": "Vùng nội dung"
+        }
+      ]
+    }
+  },
+  "interface-before-after": {
+    "category": "compositions",
+    "best_for": "So sánh hai trạng thái giao diện",
+    "graphic": {
+      "type": "before_after",
+      "before": {
+        "type": "button",
+        "items": [
+          "Lưu",
+          "Gửi"
+        ]
+      },
+      "after": {
+        "type": "button",
+        "items": [
+          "Lưu và gửi"
+        ]
+      }
+    }
+  },
+  "metric-trend": {
+    "category": "compositions",
+    "best_for": "Ghép chỉ số nổi bật với diễn biến",
+    "graphic": {
+      "type": "metric_trend",
+      "value": "+18 đpt",
+      "label": "Tỷ lệ mở email",
+      "unit": "%",
+      "items": [
+        {
+          "label": "T1",
+          "value": 24
+        },
+        {
+          "label": "T2",
+          "value": 31
+        },
+        {
+          "label": "T3",
+          "value": 33
+        },
+        {
+          "label": "T4",
+          "value": 42
+        }
+      ]
+    }
+  },
+  "timeline-flow-cards": {
+    "category": "timelines",
+    "best_for": "Hành trình khách hàng hoặc quy trình từng bước dạng thẻ nổi bật",
+    "graphic": {
+      "type": "timeline",
+      "style": "cards",
+      "items": [
+        {
+          "when": "Ngày 1",
+          "label": "Hỏi giá",
+          "detail": "Gửi tin nhắn tư vấn"
+        },
+        {
+          "when": "Ngày 2",
+          "label": "Chờ đợi",
+          "detail": "Không ai phản hồi"
+        },
+        {
+          "when": "Ngày 3",
+          "label": "Chọn bên khác",
+          "detail": "Mất khách hàng",
+          "status": "accent"
+        }
+      ]
+    }
+  },
+  "versus-manual-vs-auto": {
+    "category": "compositions",
+    "best_for": "So sánh trực diện hai cách tiếp cận: Thủ công vs Tự động hóa",
+    "graphic": {
+      "type": "versus",
+      "left": {
+        "badge": "Cách cũ",
+        "title": "Làm thủ công",
+        "points": [
+          "Copy paste từng dòng",
+          "Mất 3 tiếng mỗi ngày",
+          "Dễ sót khách hàng"
+        ]
+      },
+      "right": {
+        "badge": "Chuẩn mới",
+        "title": "Tự động hóa",
+        "points": [
+          "Đồng bộ real-time",
+          "Chạy ngầm 24/7",
+          "0% tỷ lệ bỏ quên"
+        ]
+      }
+    }
+  },
+  "chat-sales-inquiry": {
+    "category": "compositions",
+    "best_for": "Mô phỏng tin nhắn hội thoại 2 chiều kể câu chuyện tình huống thực tế",
+    "graphic": {
+      "type": "chat_dialogue",
+      "messages": [
+        {
+          "side": "left",
+          "sender": "Khách hàng",
+          "text": "Bên bạn có làm tích hợp CRM không?"
+        },
+        {
+          "side": "right",
+          "sender": "Hệ thống AI",
+          "text": "Dạ có ạ, đây là video case study 2 phút."
+        },
+        {
+          "side": "left",
+          "sender": "Khách hàng",
+          "text": "Đúng cái mình cần! Book demo mai luôn nhé."
+        }
+      ]
+    }
+  },
+  "terminal-agent-prompt": {
+    "category": "compositions",
+    "best_for": "Hiển thị Prompt AI, mã lệnh Automation hoặc file cấu hình phong cách macOS",
+    "graphic": {
+      "type": "code_terminal",
+      "title": "lead_qualifier.py",
+      "lines": [
+        "> Role: Senior Automation Agent",
+        "> Trigger: Khách điền form Typeform",
+        "> Action: Phân loại ngân sách & nhu cầu",
+        "> Sync: Đẩy data về Notion CRM + Ping Slack",
+        "> Status: Hoàn thành trong 1.2s"
+      ]
+    }
+  },
+  "bento-growth-metrics": {
+    "category": "charts",
+    "best_for": "Cụm 3 khối bento số liệu chứng minh kết quả (Proof / ROI) tác động mạnh",
+    "graphic": {
+      "type": "bento_metrics",
+      "cards": [
+        {
+          "number": "15h",
+          "unit": "/tuần",
+          "label": "Thời gian tiết kiệm",
+          "badge": "Tự động",
+          "highlight": true
+        },
+        {
+          "number": "3.5x",
+          "unit": "",
+          "label": "Tăng tỷ lệ chốt demo",
+          "badge": "Tăng trưởng"
+        },
+        {
+          "number": "0đ",
+          "unit": "",
+          "label": "Phí phát sinh",
+          "badge": "Tối ưu"
+        }
+      ]
+    }
+  },
+  "notifications-stripe-notion": {
+    "category": "feedback",
+    "best_for": "Chồng thông báo iOS nổ liên hoàn chứng minh hệ thống chạy ngầm 24/7",
+    "graphic": {
+      "type": "notification_stack",
+      "notifications": [
+        {
+          "app": "Stripe",
+          "time": "Vừa xong",
+          "title": "Thanh toán mới: +",
+          "detail": "Gói Starter Automation vừa được thanh toán thành công."
+        },
+        {
+          "app": "Calendly",
+          "time": "2 phút trước",
+          "title": "Lịch demo mới được đặt",
+          "detail": "Khách hàng Hoàng Nam đặt hẹn Thứ Hai lúc 10:00."
+        },
+        {
+          "app": "Notion",
+          "time": "5 phút trước",
+          "title": "Lead VIP tự động sync",
+          "detail": "Đã gửi email chào mừng và tài liệu onboarding."
+        }
+      ]
+    }
+  },
+  "flywheel-growth-loop": {
+    "category": "charts",
+    "best_for": "Vòng tuần hoàn bánh đà tăng trưởng 4 bước kết nối khép kín",
+    "graphic": {
+      "type": "cycle",
+      "center": "Bánh đà",
+      "steps": [
+        "Nội dung giá trị",
+        "Khách hàng tin cậy",
+        "Hệ thống tự động",
+        "Doanh thu bền vững"
+      ]
+    }
+  },
+  "kanban-sales-pipeline": {
+    "category": "content",
+    "best_for": "Bảng Kanban / CRM Pipeline 3 cột quản lý luồng cơ hội bán hàng",
+    "graphic": {
+      "type": "kanban_board",
+      "columns": [
+        {
+          "name": "Lead Mới",
+          "count": 12,
+          "cards": [
+            "Typeform: Gói Pro",
+            "LinkedIn Inbox"
+          ]
+        },
+        {
+          "name": "Đang Xử Lý",
+          "count": 4,
+          "cards": [
+            "Gửi case study",
+            "Book lịch demo"
+          ]
+        },
+        {
+          "name": "Đã Chốt",
+          "count": 8,
+          "cards": [
+            "Hợp đồng ,200",
+            "Gói Starter "
+          ],
+          "highlight": true
+        }
+      ]
+    }
+  },
+  "iceberg-solopreneur-depth": {
+    "category": "compositions",
+    "best_for": "Mô hình tảng băng chìm: Phân biệt bề nổi 10% và nền móng hệ thống 90% bên dưới",
+    "graphic": {
+      "type": "iceberg",
+      "tip": {
+        "title": "Phần nổi (10%)",
+        "subtitle": "Cái người ngoài nhìn thấy",
+        "points": [
+          "Doanh thu đều đặn",
+          "Tự do thời gian",
+          "Thảnh thơi cà phê"
+        ]
+      },
+      "deep": {
+        "title": "Phần chìm (90%)",
+        "subtitle": "Hệ thống vận hành thực sự bên dưới",
+        "points": [
+          "Hệ thống CRM tự động phân loại lead",
+          "Phễu email nuôi dưỡng khách hàng 24/7",
+          "Quy trình SOP không phụ thuộc người làm"
+        ]
+      }
+    }
+  },
+  "myth-truth-team-scale": {
+    "category": "content",
+    "best_for": "Bẻ gãy tư duy cũ: Lầm tưởng thường gặp vs Sự thật thực chiến",
+    "graphic": {
+      "type": "myth_truth",
+      "myth": {
+        "label": "❌ LẦM TƯỞNG THƯỜNG GẶP",
+        "text": "Cần thuê cả đội ngũ 5 người mới quản lý nổi 100 khách hàng mỗi tháng."
+      },
+      "truth": {
+        "label": "💡 SỰ THẬT THỰC CHIẾN",
+        "text": "Chỉ cần 1 luồng Make + Notion tự động phân loại và chăm sóc 24/7."
+      }
+    }
+  },
+  "checklist-automation-progress": {
+    "category": "feedback",
+    "best_for": "Checklist chuẩn hóa quy trình kèm thanh phần trăm hoàn thành",
+    "graphic": {
+      "type": "checklist_progress",
+      "progress": 80,
+      "label": "Tiến độ chuẩn hóa hệ thống",
+      "items": [
+        {
+          "text": "Xây phễu thu thập thông tin tự động",
+          "done": true
+        },
+        {
+          "text": "Đồng bộ dữ liệu khách về Notion CRM",
+          "done": true
+        },
+        {
+          "text": "Tự động gửi email nuôi dưỡng sau 5 phút",
+          "done": true
+        },
+        {
+          "text": "Tự động chốt lịch hẹn qua Google Calendar",
+          "done": false
+        }
+      ]
+    }
+  },
+  "receipt-time-waste-bill": {
+    "category": "content",
+    "best_for": "Hóa đơn kê khai các đầu việc thủ công lãng phí thời gian mỗi ngày",
+    "graphic": {
+      "type": "receipt_bill",
+      "header": "HÓA ĐƠN LÃNG PHÍ THỜI GIAN",
+      "subtitle": "Chi phí vận hành thủ công mỗi ngày của Solo Founder",
+      "items": [
+        {
+          "label": "Gõ tay trả lời inbox lặp lại",
+          "cost": "2.5 giờ"
+        },
+        {
+          "label": "Copy data thủ công qua Excel",
+          "cost": "2.0 giờ"
+        },
+        {
+          "label": "Soạn email báo giá từng người",
+          "cost": "1.5 giờ"
+        },
+        {
+          "label": "Tìm kiếm file và tài liệu cũ",
+          "cost": "1.0 giờ"
+        }
+      ],
+      "total": {
+        "label": "TỔNG THỜI GIAN ĐỐT MỖI NGÀY",
+        "value": "7.0 GIỜ / NGÀY"
+      }
+    }
+  },
+  "decision-tree-lead-growth": {
+    "category": "charts",
+    "best_for": "Cây quyết định: Hướng dẫn hành động đúng theo từng điều kiện thực tế",
+    "graphic": {
+      "type": "decision_tree",
+      "question": "Bạn có bao nhiêu lead mới mỗi tuần?",
+      "branches": [
+        {
+          "condition": "< 10 lead/tuần",
+          "action": "Tập trung làm content kéo traffic"
+        },
+        {
+          "condition": "> 10 lead/tuần",
+          "action": "Bắt buộc dựng hệ thống CRM tự động",
+          "highlight": true
+        }
+      ]
+    }
+  },
+  "01-timeline-cards": {
+    "category": "timelines",
+    "best_for": "Lộ trình 3 bước dạng thẻ tối giản",
+    "graphic": {
+      "type": "timeline_cards",
+      "items": [
+        {
+          "when": "Ngày 1",
+          "label": "Hỏi giá"
+        },
+        {
+          "when": "Ngày 2",
+          "label": "Chờ đợi"
+        },
+        {
+          "when": "Ngày 3",
+          "label": "Mất khách",
+          "highlight": true
+        }
+      ]
+    }
+  },
+  "02-timeline-dots": {
+    "category": "timelines",
+    "best_for": "Tiến trình mốc thời gian chấm đôi thanh lịch",
+    "graphic": {
+      "type": "timeline_dots",
+      "items": [
+        {
+          "when": "T1",
+          "label": "Khởi đầu"
+        },
+        {
+          "when": "T2",
+          "label": "Tăng tốc"
+        },
+        {
+          "when": "T3",
+          "label": "Tự động"
+        }
+      ]
+    }
+  },
+  "03-step-flow": {
+    "category": "flow",
+    "best_for": "Quy trình 01 -> 02 -> 03 hình học kết nối mũi tên",
+    "graphic": {
+      "type": "step_flow",
+      "steps": [
+        "Thu thập",
+        "Phân loại",
+        "Chốt đơn"
+      ]
+    }
+  },
+  "04-flywheel": {
+    "category": "charts",
+    "best_for": "Bánh đà tuần hoàn 4 điểm xoay quanh lõi trung tâm",
+    "graphic": {
+      "type": "flywheel",
+      "center": "Bánh đà",
+      "steps": [
+        "Nội dung",
+        "Khách hàng",
+        "Hệ thống",
+        "Doanh thu"
+      ]
+    }
+  },
+  "05-branch-split": {
+    "category": "flow",
+    "best_for": "1 luồng tách làm 2 nhánh rẽ: Thủ công vs Tự động",
+    "graphic": {
+      "type": "branch_split",
+      "root": "100 Lead mới",
+      "path_a": "Thủ công (Mất 80%)",
+      "path_b": "Tự động (Chốt 3x)"
+    }
+  },
+  "06-versus-minimal": {
+    "category": "compositions",
+    "best_for": "Đối chiếu trực diện: ❌ Làm tay vs ✅ Hệ thống",
+    "graphic": {
+      "type": "versus_minimal",
+      "left": "Làm tay",
+      "right": "Hệ thống"
+    }
+  },
+  "07-balance-scale": {
+    "category": "compositions",
+    "best_for": "Cán cân bập bênh: Chi phí (nhẹ) vs Giá trị (nặng)",
+    "graphic": {
+      "type": "balance_scale",
+      "left": "Chi phí",
+      "right": "Giá trị"
+    }
+  },
+  "08-pill-compare": {
+    "category": "compositions",
+    "best_for": "Cặp pill đối lập: ❌ Trước vs ✅ Sau",
+    "graphic": {
+      "type": "pill_compare",
+      "before": "Làm tay tốn 3h",
+      "after": "Tự động chạy 24/7"
+    }
+  },
+  "09-priority-pyramid": {
+    "category": "charts",
+    "best_for": "Kim tự tháp năng lực 3 tầng: Hệ thống -> Đòn bẩy -> Thao tác",
+    "graphic": {
+      "type": "priority_pyramid",
+      "tiers": [
+        "Hệ thống",
+        "Đòn bẩy",
+        "Thao tác"
+      ]
+    }
+  },
+  "10-iceberg-minimal": {
+    "category": "compositions",
+    "best_for": "Tảng băng chìm tối giản: 10% Bề nổi vs 90% Chìm ngầm",
+    "graphic": {
+      "type": "iceberg_minimal",
+      "top": "10% Kết quả thấy được",
+      "deep": "90% Hệ thống vận hành ngầm"
+    }
+  },
+  "11-stat-highlight": {
+    "category": "charts",
+    "best_for": "1 Con số kết quả khổng lồ (3.5x) với badge",
+    "graphic": {
+      "type": "stat_highlight",
+      "value": "3.5x",
+      "label": "Tăng tỷ lệ chốt demo",
+      "badge": "TỰ ĐỘNG"
+    }
+  },
+  "12-bento-stat-duo": {
+    "category": "charts",
+    "best_for": "2 Khối bento số liệu to cạnh nhau: 15h & 0đ",
+    "graphic": {
+      "type": "bento_stat_duo",
+      "left": {
+        "value": "15h",
+        "label": "Tiết kiệm/tuần"
+      },
+      "right": {
+        "value": "0đ",
+        "label": "Phí nhân sự"
+      }
+    }
+  },
+  "13-speedometer-gauge": {
+    "category": "charts",
+    "best_for": "Đồng hồ đo hiệu suất bán nguyệt có kim chỉ 85%",
+    "graphic": {
+      "type": "speedometer_gauge",
+      "score": 85,
+      "label": "Hiệu suất hệ thống"
+    }
+  },
+  "14-progress-bar": {
+    "category": "feedback",
+    "best_for": "Thanh tiến trình rộng tối giản 75%",
+    "graphic": {
+      "type": "progress_bar",
+      "value": 75,
+      "label": "Độ phủ tự động hóa"
+    }
+  },
+  "15-bar-comparison": {
+    "category": "charts",
+    "best_for": "Biểu đồ so sánh 2 cột ngang: Ngắn (25%) vs Dài (90%)",
+    "graphic": {
+      "type": "bar_comparison",
+      "bars": [
+        {
+          "label": "Thủ công",
+          "value": 25
+        },
+        {
+          "label": "Tự động",
+          "value": 90,
+          "highlight": true
+        }
+      ]
+    }
+  },
+  "16-hub-spoke": {
+    "category": "architecture",
+    "best_for": "Lõi trung tâm Notion CRM kết nối 4 ứng dụng vệ tinh",
+    "graphic": {
+      "type": "hub_spoke",
+      "hub": "Notion CRM",
+      "nodes": [
+        "Typeform",
+        "Stripe",
+        "Gmail",
+        "Slack"
+      ]
+    }
+  },
+  "17-stack-layers": {
+    "category": "architecture",
+    "best_for": "Hệ thống 3 lớp xếp chồng: Tự động -> Dữ liệu -> Kênh",
+    "graphic": {
+      "type": "stack_layers",
+      "layers": [
+        "3. Tự động hóa (Make / n8n)",
+        "2. Cơ sở dữ liệu (Notion / Airtable)",
+        "1. Kênh thu hút (Social / Ads)"
+      ]
+    }
+  },
+  "18-funnel-minimal": {
+    "category": "charts",
+    "best_for": "Phễu chuyển đổi 3 tầng thu hẹp dần",
+    "graphic": {
+      "type": "funnel_minimal",
+      "stages": [
+        {
+          "label": "1,000 Ghé thăm"
+        },
+        {
+          "label": "150 Quan tâm"
+        },
+        {
+          "label": "30 Chốt đơn"
+        }
+      ]
+    }
+  },
+  "19-matrix-2x2": {
+    "category": "charts",
+    "best_for": "Ma trận 4 ô vuông phân loại việc: Tự động, Tự làm...",
+    "graphic": {
+      "type": "matrix_2x2",
+      "quadrants": [
+        "Bỏ qua",
+        "Tự động",
+        "Ủy quyền",
+        "Tự làm"
+      ]
+    }
+  },
+  "20-radar-target": {
+    "category": "charts",
+    "best_for": "Bia ngắm đồng tâm hội tụ vào khách hàng lý tưởng",
+    "graphic": {
+      "type": "radar_target",
+      "target": "Khách hàng lý tưởng"
+    }
+  },
+  "21-terminal-minimal": {
+    "category": "mockups",
+    "best_for": "Cửa sổ dòng lệnh macOS tối giản 2 dòng lệnh",
+    "graphic": {
+      "type": "terminal_minimal",
+      "lines": [
+        "> n8n start --workflow crm_sync",
+        "> [SUCCESS] 42 leads synced."
+      ]
+    }
+  },
+  "22-chat-bubble-duo": {
+    "category": "mockups",
+    "best_for": "Chỉ đúng 2 bong bóng thoại: Hỏi ngắn -> Đáp ngắn",
+    "graphic": {
+      "type": "chat_bubble_duo",
+      "question": "Tự động hóa có phức tạp không?",
+      "answer": "Chỉ mất 1 buổi để thiết lập."
+    }
+  },
+  "23-kanban-minimal": {
+    "category": "mockups",
+    "best_for": "Bảng Kanban 3 cột với các khối thẻ shape trừu tượng",
+    "graphic": {
+      "type": "kanban_minimal",
+      "columns": [
+        "Chờ xử lý",
+        "Đang chạy",
+        "Đã chốt"
+      ]
+    }
+  },
+  "24-toggle-switch": {
+    "category": "mockups",
+    "best_for": "Công tắc bật/tắt to bản: Hệ thống tự động BẬT",
+    "graphic": {
+      "type": "toggle_switch",
+      "active": true,
+      "label_on": "Hệ thống tự động: BẬT"
+    }
+  },
+  "25-slider-control": {
+    "category": "mockups",
+    "best_for": "Thanh trượt điều khiển mức độ tự động hóa 80%",
+    "graphic": {
+      "type": "slider_control",
+      "value": 80,
+      "label": "Mức độ tự động hóa"
+    }
+  },
+  "26-status-signal": {
+    "category": "signals",
+    "best_for": "Đèn tín hiệu giao thông 3 màu: Đỏ - Vàng - Xanh",
+    "graphic": {
+      "type": "status_signal",
+      "active": 2,
+      "labels": [
+        "Nguy hiểm",
+        "Cảnh báo",
+        "Tối ưu"
+      ]
+    }
+  },
+  "27-badge-group": {
+    "category": "signals",
+    "best_for": "Dãy 4 huy hiệu bo tròn công nghệ: Notion, Make...",
+    "graphic": {
+      "type": "badge_group",
+      "badges": [
+        "Notion",
+        "Make",
+        "Claude AI",
+        "Stripe"
+      ]
+    }
+  },
+  "28-checklist-minimal": {
+    "category": "signals",
+    "best_for": "3 Mục checklist ngắn gọn với checkbox tích cam",
+    "graphic": {
+      "type": "checklist_minimal",
+      "items": [
+        "Thu thập thông tin",
+        "Đồng bộ cơ sở dữ liệu",
+        "Gửi phản hồi tự động"
+      ]
+    }
+  },
+  "29-notification-pill": {
+    "category": "signals",
+    "best_for": "1 Thẻ thông báo nổi duy nhất kiểu iOS: +$490",
+    "graphic": {
+      "type": "notification_pill",
+      "app": "Stripe",
+      "message": "Thanh toán mới: +$490",
+      "time": "Vừa xong"
+    }
+  },
+  "30-lock-unlock": {
+    "category": "signals",
+    "best_for": "Cặp icon Khóa (Thủ công) vs Mở khóa (Tự do)",
+    "graphic": {
+      "type": "lock_unlock",
+      "locked": "Bế tắc thủ công",
+      "unlocked": "Giải phóng thời gian"
+    }
+  }
+}

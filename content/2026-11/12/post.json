@@ -1,0 +1,149 @@
+{
+  "post_id": "post_5_cong_cu_nang_suat",
+  "date": "2026-11-12",
+  "author": "@minhkwan",
+  "title": "5 công cụ nâng cấp cả hệ thống làm việc",
+  "format": "format_1",
+  "caption": "Cài thêm app thì dễ. Biết app nào đáng giữ mới khó.\n\nKhi thử một công cụ mới, tính cả thời gian cài đặt, nhập dữ liệu và sửa lỗi. Nếu sau vài lần dùng mà việc vẫn chậm hơn trước, quy trình đó có thể chưa cần thêm app.\n\nApp nào bạn từng cài rồi bỏ vì dùng còn lâu hơn làm tay?\n\n#minhkwan #productivity #automation #ai #worktools",
+  "slides": [
+    {
+      "slide_number": 1,
+      "type": "cover",
+      "top_logo": "post-automation/content/2026-11/12/screenshot/cover-bolt.png",
+      "top_logo_y": 162,
+      "top_logo_h": 230,
+      "title_y": 530,
+      "icon_row": [
+        "chatgpt",
+        "notion",
+        "microsoft-excel",
+        "odoo",
+        "n8n"
+      ],
+      "icon_row_y": 1090,
+      "icon_h": 146,
+      "icon_spacing": 86,
+      "cover_trio": {
+        "left": "post-automation/assets/celebrities/steve_jobs_cutout.png",
+        "right": "post-automation/assets/celebrities/sam_altman_cutout.png",
+        "center": "post-automation/assets/characters/library/posts/post_5_cong_cu_nang_suat/01_cover.png",
+        "left_h": 695,
+        "right_h": 695,
+        "center_h": 550,
+        "grounded": true,
+        "bottom_offset": 20
+      },
+      "title": "5 công cụ",
+      "accent": "Nâng cấp cả hệ thống làm việc",
+      "accent_y": 747,
+      "show_underline": false
+    },
+    {
+      "slide_number": 2,
+      "type": "content",
+      "format": "format_1",
+      "slug": "chatgpt",
+      "title": "01. ChatGPT",
+      "title_y": 140,
+      "screenshot": "post-automation/assets/screenshots/ChatGPT.png",
+      "screenshot_y": 440,
+      "screenshot_h": 980,
+      "body": [
+        "Giao việc cho AI Agent,",
+        "từ nghiên cứu và phân tích",
+        "đến thực thi và theo dõi định kỳ."
+      ],
+      "character_file": "02_chatgpt.png",
+      "character_h": 540
+    },
+    {
+      "slide_number": 3,
+      "type": "content",
+      "format": "format_1",
+      "slug": "notion",
+      "title": "02. Notion",
+      "title_y": 140,
+      "screenshot": "post-automation/assets/screenshots/notion.png",
+      "screenshot_y": 440,
+      "screenshot_h": 980,
+      "body": [
+        "Kết nối tài liệu, wiki và dự án",
+        "để cả đội làm việc",
+        "trên cùng một nền tảng."
+      ],
+      "character_file": "03_notion.png",
+      "character_h": 540
+    },
+    {
+      "slide_number": 4,
+      "type": "content",
+      "format": "format_1",
+      "slug": "excel",
+      "title": "03. Excel",
+      "title_y": 140,
+      "screenshot": "post-automation/assets/screenshots/excel.jpg",
+      "screenshot_y": 440,
+      "screenshot_h": 980,
+      "body": [
+        "Biến dữ liệu thô thành mô hình",
+        "tính toán và báo cáo",
+        "phục vụ quyết định."
+      ],
+      "character_file": "04_excel.png",
+      "character_h": 540
+    },
+    {
+      "slide_number": 5,
+      "type": "content",
+      "format": "format_1",
+      "slug": "odoo",
+      "title": "04. Odoo",
+      "title_y": 140,
+      "screenshot": "post-automation/assets/screenshots/odoo.png",
+      "screenshot_y": 440,
+      "screenshot_h": 980,
+      "body": [
+        "Điều hành bán hàng, kho,",
+        "kế toán và nhân sự trên một",
+        "nền tảng ERP tích hợp."
+      ],
+      "character_file": "05_odoo.png",
+      "character_h": 540
+    },
+    {
+      "slide_number": 6,
+      "type": "content",
+      "format": "format_1",
+      "slug": "n8n",
+      "title": "05. n8n",
+      "title_y": 140,
+      "screenshot": "post-automation/assets/screenshots/n8n.jpg",
+      "screenshot_y": 440,
+      "screenshot_h": 980,
+      "body": [
+        "Kết nối ứng dụng, dữ liệu và AI",
+        "để tự động hóa quy trình nhiều bước."
+      ],
+      "character_file": "06_n8n.png",
+      "character_h": 600
+    },
+    {
+      "slide_number": 7,
+      "type": "cta",
+      "format": "format_2",
+      "slug": "cta",
+      "title": "Lưu lại",
+      "accent": "bộ công cụ này.",
+      "brand": {
+        "type": "bookmark",
+        "logo_file": "post-automation/assets/icons/bookmark.png"
+      },
+      "body": [
+        "Bắt đầu từ khâu đang ngốn",
+        "nhiều giờ nhất của bạn."
+      ],
+      "character_file": "07_cta.png",
+      "character_h": 720
+    }
+  ]
+}

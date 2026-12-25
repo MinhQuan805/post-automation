@@ -5,52 +5,76 @@
   "companion": "grey british shorthair cat",
   "poses": {
     "1": {
-      "file": "sample 1.png",
+      "file": "library/pet-care/petting-gray-cat.png",
       "action": "crouching_petting_cat",
       "mood": "friendly, caring",
       "best_for": "community, care, welcome, support, parents"
     },
     "2": {
-      "file": "sample 2.png",
+      "file": "library/poses/standing-with-gray-cat.png",
       "action": "standing_idle",
       "mood": "calm, observant, confident",
       "best_for": "introduction, casual list, general business"
     },
     "3": {
-      "file": "sample 3.png",
+      "file": "library/sports/fitness/mirror-flex.png",
       "action": "mirror_flexing_buff_reflection",
       "mood": "confident, ambitious, strong",
       "best_for": "strength, fitness, Gymshark, empowerment"
     },
     "4": {
-      "file": "sample 4.png",
+      "file": "library/poses/pointing-up-eureka.png",
       "action": "pointing_up_eureka",
       "mood": "excited, teaching, smart",
       "best_for": "tips, key insight, core rule, aha moment"
     },
     "5": {
-      "file": "sample 5.png",
-      "action": "smiling_waving_highfive_cat",
-      "mood": "joyful, friendly, engaging",
-      "best_for": "CTA, greeting, saying goodbye, follow call"
+      "file": "library/data-analytics/trading-desk.png",
+      "action": "monitoring_trading_desk",
+      "mood": "focused, analytical",
+      "best_for": "finance, data, trading, dashboards"
     },
     "6": {
-      "file": "sample 6.png",
+      "file": "library/self-care/holding-mirror.png",
       "action": "holding_mirror_for_girl_sparkles",
       "mood": "beauty, confidence, empowering",
       "best_for": "women, beauty, Glossier, self-love"
     },
     "7": {
-      "file": "sample 7.png",
+      "file": "library/sleep/sleeping-with-gray-cat.png",
       "action": "sleeping_in_bed_with_cat",
       "mood": "peaceful, restful, relaxed",
       "best_for": "sleep, passive income, calm, stress relief, Uber Eats"
     },
     "8": {
-      "file": "sample 8.png",
+      "file": "library/hobbies/building-block-rocket.png",
       "action": "assembling_lego_rocket_blocks",
       "mood": "playful, imaginative, dreaming",
       "best_for": "kids, dreams, LEGO, imagination"
+    },
+    "9": {
+      "file": "library/solopreneur-life/working-on-laptop-at-home.png",
+      "action": "working_on_laptop_at_home",
+      "mood": "relaxed, focused",
+      "best_for": "remote work, solopreneur, coding"
+    },
+    "10": {
+      "file": "library/poses/waving-with-gray-cat.png",
+      "action": "waving_with_gray_cat",
+      "mood": "joyful, friendly",
+      "best_for": "greeting, CTA"
+    },
+    "11": {
+      "file": "library/learn-programming/learning-in-beanbag.png",
+      "action": "learning_in_beanbag",
+      "mood": "curious, relaxed",
+      "best_for": "learning, notes, knowledge"
+    },
+    "12": {
+      "file": "library/poses/treasure-chest-cta.png",
+      "action": "treasure_chest_cta",
+      "mood": "playful, rewarding",
+      "best_for": "CTA, discovery, value"
     }
   }
 }

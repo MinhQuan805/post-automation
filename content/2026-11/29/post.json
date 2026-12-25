@@ -1,0 +1,177 @@
+{
+  "post_id": "post_20261129_1_landing_page_commerce",
+  "date": "2026-11-29",
+  "title": "Landing Page thường vs Landing Page Commerce",
+  "author": "@minhkwan",
+  "format": "format_2",
+  "caption": "Khách bấm quảng cáo rồi thoát trang không hẳn do sản phẩm kém, mà thường vì trang đích đang làm loãng sự chú ý.\n\nKhi chạy quảng cáo bán lẻ, việc rút gọn điều hướng và giữ thông điệp khớp 100% trong 3 giây đầu giúp người mua đi thẳng tới bước thanh toán.\n\nTrang đích hiện tại của bạn đang tối ưu cho thu lead hay chốt đơn trực tiếp?\n\n#minhkwan #landingpage #ecommerce #conversion #marketing",
+  "slides": [
+    {
+      "slide_number": 1,
+      "type": "cover",
+      "title": "Bấm Ads không mua?",
+      "accent": "Khác biệt ở Landing Page",
+      "title_y": 440,
+      "accent_y": 800,
+      "show_underline": true,
+      "character_file": "post-automation/assets/characters/library/marketing/05-landing-page.png",
+      "character_h": 1020,
+      "bottom_offset": 15
+    },
+    {
+      "slide_number": 2,
+      "type": "content",
+      "title": "1. Hai mục tiêu khác nhau",
+      "accent": "Thu lead vs Chốt đơn",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "table",
+        "columns": [
+          "Loại trang",
+          "Mục tiêu chính",
+          "Hành động"
+        ],
+        "rows": [
+          [
+            "Trang thường",
+            "Giới thiệu, thu lead",
+            "Đăng ký tư vấn"
+          ],
+          [
+            "Commerce",
+            "Chốt đơn trực tiếp",
+            "Thanh toán ngay"
+          ]
+        ]
+      },
+      "body": [
+        "Landing Page Commerce rút ngắn tối đa hành trình mua hàng."
+      ],
+      "character_file": "post-automation/assets/characters/library/ecommerce/02-listing.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 3,
+      "type": "content",
+      "title": "2. Cắt điều hướng thừa",
+      "accent": "Khớp Ads trong 3 giây đầu",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "process",
+        "items": [
+          {
+            "step": "1",
+            "label": "Khớp 100% mẫu Ads"
+          },
+          {
+            "step": "2",
+            "label": "Bỏ menu lướt trang"
+          },
+          {
+            "step": "3",
+            "label": "Tập trung nút mua"
+          }
+        ]
+      },
+      "body": [
+        "Xóa bỏ rào cản tâm lý ngay khoảnh khắc khách vừa chạm trang."
+      ],
+      "character_file": "post-automation/assets/characters/library/ecommerce/04-checkout.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 4,
+      "type": "content",
+      "title": "3. Hiệu quả đo lường",
+      "accent": "Tác động trực tiếp doanh thu",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "bar_chart",
+        "items": [
+          {
+            "label": "Giảm tỷ lệ thoát",
+            "value": 72
+          },
+          {
+            "label": "Tăng tỷ lệ chuyển đổi",
+            "value": 10
+          },
+          {
+            "label": "Tăng doanh thu / khách",
+            "value": 10
+          }
+        ],
+        "max": 100,
+        "unit": "%"
+      },
+      "body": [
+        "Ít điểm phân tâm hơn đồng nghĩa tỷ lệ ra đơn cao hơn."
+      ],
+      "character_file": "post-automation/assets/characters/library/data-analytics/05-conversion.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 5,
+      "type": "content",
+      "title": "4. Khi nào nên áp dụng?",
+      "accent": "Đúng sản phẩm mới hiệu quả",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "table",
+        "columns": [
+          "Ngành hàng",
+          "Đặc điểm",
+          "Phù hợp"
+        ],
+        "rows": [
+          [
+            "Sức khỏe, làm đẹp",
+            "Mua lặp lại thường xuyên",
+            "Nên dùng"
+          ],
+          [
+            "Thời trang, phụ kiện",
+            "Sản phẩm trực quan",
+            "Nên dùng"
+          ],
+          [
+            "Dịch vụ giá trị cao",
+            "Cần nhiều bối cảnh",
+            "Không nên"
+          ]
+        ]
+      },
+      "body": [
+        "Dịch vụ cần tư vấn sâu vẫn nên dùng trang đích cung cấp bối cảnh."
+      ],
+      "character_file": "post-automation/assets/characters/library/marketing/08-funnel.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 6,
+      "type": "cta",
+      "format": "format_2",
+      "title": "Chọn đúng trang đích",
+      "accent": "Đừng mất tiền Ads oan",
+      "graphic_height": 360,
+      "graphic": {
+        "type": "list_cards",
+        "items": [
+          {
+            "label": "Sản phẩm trực quan: Dùng Commerce Page",
+            "icon": "target"
+          },
+          {
+            "label": "Dịch vụ giá trị cao: Dùng trang thu Lead",
+            "icon": "proof"
+          }
+        ]
+      },
+      "body": [
+        "Lưu lại để kiểm tra lại luồng chuyển đổi của bạn."
+      ],
+      "character_file": "post-automation/assets/characters/library/poses/09-offering-card.png",
+      "character_h": 850
+    }
+  ]
+}

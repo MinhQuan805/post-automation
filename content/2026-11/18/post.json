@@ -1,0 +1,178 @@
+{
+  "post_id": "post_06_90_phan_tram_dung_ai_nham",
+  "date": "2026-11-18",
+  "title": "90% người dùng AI chỉ đang dùng Google kiểu mới",
+  "author": "@minhkwan",
+  "format": "format_2",
+  "caption": "Dùng AI để hỏi đáp linh tinh hay viết văn mẫu là cấp độ cơ bản nhất.\n\n10% những người thực sự tạo ra doanh thu với AI không chat qua lại từng câu. Họ biến AI thành nhân viên cày ngầm: tự tóm tắt họp, tự đối soát dữ liệu, và tự động hóa toàn bộ luồng tiếp nhận khách.\n\nLưu lại để nâng cấp cách dùng AI của bạn.\n\n#minhkwan #ai #chatgpt #claude #aiautomation #productivity",
+  "slides": [
+    {
+      "slide_number": 1,
+      "type": "cover",
+      "title": "90% người dùng AI",
+      "accent": "Chỉ dùng như Google kiểu mới",
+      "title_y": 440,
+      "accent_y": 800,
+      "show_underline": true,
+      "cover_trio": {
+        "left": "post-automation/assets/celebrities/sam_altman_cutout.png",
+        "right": "post-automation/assets/celebrities/dario_amodei_cutout.png",
+        "center": "post-automation/assets/characters/library/ai/01-prompt.png",
+        "left_h": 720,
+        "right_h": 720,
+        "center_h": 550,
+        "left_x": 100,
+        "right_x": 1400,
+        "grounded": true,
+        "bottom_offset": 20
+      }
+    },
+    {
+      "slide_number": 2,
+      "type": "content",
+      "title": "1. Kim tự tháp AI",
+      "accent": "Bạn đang ở tầng nào?",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "bar_chart",
+        "items": [
+          {
+            "label": "Hỏi đáp chat: 90%",
+            "value": 90
+          },
+          {
+            "label": "Tự động hóa: 8%",
+            "value": 8
+          },
+          {
+            "label": "AI Agent độc lập: 2%",
+            "value": 2
+          }
+        ],
+        "max": 100,
+        "unit": "%"
+      },
+      "body": [
+        "Hầu hết mọi người chỉ dừng lại ở ô cửa sổ chat."
+      ],
+      "character_file": "post-automation/assets/characters/library/ai/02-context.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 3,
+      "type": "content",
+      "title": "2. Hai cách dùng",
+      "accent": "Giải trí vs Tạo ra tiền",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "table",
+        "columns": [
+          "Cách tiếp cận",
+          "Thao tác",
+          "Giá trị nhận"
+        ],
+        "rows": [
+          [
+            "Người dùng thông thường",
+            "Gõ chat thủ công",
+            "Văn mẫu chung chung"
+          ],
+          [
+            "Người làm hệ thống",
+            "Nối API & Workflow",
+            "Tự động xử lý công việc"
+          ]
+        ]
+      },
+      "body": [
+        "Đừng chat với AI, hãy giao việc và quyền hạn cho nó."
+      ],
+      "character_file": "post-automation/assets/characters/library/ai/07-voice.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 4,
+      "type": "content",
+      "title": "3. Ba việc nên giao AI",
+      "accent": "Những việc tốn giờ nhất",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "process",
+        "items": [
+          {
+            "step": "1",
+            "label": "Đọc tóm tắt họp"
+          },
+          {
+            "step": "2",
+            "label": "Phân loại ticket"
+          },
+          {
+            "step": "3",
+            "label": "Soạn nháp báo giá"
+          }
+        ]
+      },
+      "body": [
+        "Giao cho AI phần việc lặp lại để giữ đầu óc sáng tạo."
+      ],
+      "character_file": "post-automation/assets/characters/library/ai/09-verify.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 5,
+      "type": "content",
+      "title": "4. Lộ trình nâng cấp",
+      "accent": "Từ người hỏi sang người điều khiển",
+      "graphic_height": 380,
+      "graphic": {
+        "type": "timeline",
+        "items": [
+          {
+            "when": "Cấp 1",
+            "label": "Prompt chuẩn"
+          },
+          {
+            "when": "Cấp 2",
+            "label": "Nối n8n / Zapier"
+          },
+          {
+            "when": "Cấp 3",
+            "label": "AI Agent tự chạy"
+          }
+        ]
+      },
+      "body": [
+        "Công nghệ mạnh nhất là công nghệ chạy ngầm phía sau."
+      ],
+      "character_file": "post-automation/assets/characters/library/ai/03-draft.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 6,
+      "type": "cta",
+      "title": "Nâng cấp cách dùng AI",
+      "accent": "Ngừng gõ văn mẫu",
+      "graphic_height": 360,
+      "graphic": {
+        "type": "list_cards",
+        "items": [
+          {
+            "label": "Tìm 1 tác vụ lặp lại mỗi ngày để đưa cho AI",
+            "icon": "target"
+          },
+          {
+            "label": "Kết nối AI vào bảng tính hoặc Google Form",
+            "icon": "handoff"
+          }
+        ]
+      },
+      "body": [
+        "Lưu lại bài viết để từng bước làm chủ AI."
+      ],
+      "character_file": "post-automation/assets/me.png",
+      "character_h": 1100,
+      "bottom_offset": 0
+    }
+  ]
+}

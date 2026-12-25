@@ -1,0 +1,33 @@
+{
+  "post_id": "hai_lua_chon",
+  "date": "2026-11-09",
+  "title": "Cùng 30 phút, hai lựa chọn",
+  "format": "format_4",
+  "caption": "Nếu có 30 phút tối nay, bạn sẽ dùng chúng để làm gì? Chọn một việc nhỏ và thử ngay hôm nay.\n\n#minhkwan #nangsuat",
+  "slides": [
+    {
+      "slide_number": 1,
+      "type": "cover",
+      "scenes": [
+        {"image": "assets/scenes/01_luot_feed.jpg", "text": "Lướt feed 30 phút"},
+        {"image": "assets/scenes/01_viet_email.jpg", "text": "Viết email cho khách hàng 30 phút"}
+      ]
+    },
+    {
+      "slide_number": 2,
+      "type": "content",
+      "scenes": [
+        {"image": "assets/scenes/02_xem_review.jpg", "text": "Xem review công cụ 30 phút"},
+        {"image": "assets/scenes/02_lam_demo.jpg", "text": "Làm bản demo đầu tiên 30 phút"}
+      ]
+    },
+    {
+      "slide_number": 3,
+      "type": "cta",
+      "scenes": [
+        {"image": "assets/scenes/03_luu_bai.jpg", "text": "Lưu bài này"},
+        {"image": "assets/scenes/03_bat_dau.jpg", "text": "Chọn một việc và bắt đầu tối nay"}
+      ]
+    }
+  ]
+}

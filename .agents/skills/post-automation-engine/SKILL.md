@@ -7,6 +7,9 @@ description: Hướng dẫn kỹ thuật vận hành CLI post-automation, cấu 
 
 Skill hướng dẫn **vận hành hệ thống kỹ thuật, cấu hình tham số, kết xuất đồ họa tự động và quản lý file hệ thống** của bộ công cụ `post-automation` độc quyền của **Minh Kwan (@minhkwan)**.
 
+> [!NOTE]
+> **TÀI LIỆU CHIẾN LƯỢC NỀN TẢNG**: Mọi nội dung dữ liệu được đưa vào engine kết xuất phải tuân thủ nghiêm ngặt tài liệu `D:\Work\Marketing\Post & Carousel\post-automation\docs\Hệ thống Content.docx` *(hoặc `post-automation/docs/Hệ thống Content.docx`)* về độ dài câu từ (micro-copy), tính chuẩn xác và văn phong thương hiệu.
+
 ---
 
 ## 1. Cấu trúc Thư mục Chuẩn (All-in-One Content & Structured Temp)

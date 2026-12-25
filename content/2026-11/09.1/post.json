@@ -1,0 +1,226 @@
+{
+  "post_id": "post_03_github_repos_feel_illegal",
+  "format": "format_1",
+  "date": "2026-11-09",
+  "title": "10 GitHub Repo giúp bạn tiết kiệm cả đống tiền mua tool",
+  "author": "@minhkwan",
+  "caption": "Có một tool sắp gia hạn? Đây là lúc đáng để thử một lựa chọn khác.\n\nDùng dữ liệu mẫu để chạy thử một quy trình bạn làm mỗi tuần. Nếu kết quả ổn, tính thêm thời gian cài đặt và bảo trì trước khi quyết định chuyển hẳn.\n\nBạn muốn thử thay công cụ nào trước? Chia sẻ ở phần bình luận nhé.\n\n#minhkwan #ai #automation #aiagent #tools",
+  "slides": [
+    {
+      "slide_number": 1,
+      "type": "cover",
+      "top_logo": "github",
+      "title_lines": [
+        [
+          [
+            "10 GitHub ",
+            "#1C1917"
+          ],
+          [
+            "Repo",
+            "#A53F29"
+          ]
+        ],
+        [
+          [
+            "giúp bạn ",
+            "#1C1917"
+          ],
+          [
+            "tiết kiệm",
+            "#1C1917"
+          ]
+        ],
+        [
+          [
+            "cả đống tiền",
+            "#A53F29"
+          ],
+          [
+            " mua tool",
+            "#1C1917"
+          ]
+        ]
+      ],
+      "title_line_spacing": 165,
+      "icon_row": [
+        "chatgpt",
+        "claude",
+        "notion",
+        "youtube",
+        "x",
+        "docker"
+      ],
+      "cover_trio": {
+        "left": "post-automation/assets/celebrities/sam_altman_stage_cutout.png",
+        "right": "post-automation/assets/celebrities/dario_amodei_cutout.png",
+        "center": "post-automation/assets/characters/library/posts/post_03_github_repos_feel_illegal/01_cover_trio_hero.png",
+        "left_h": 750,
+        "right_h": 750,
+        "center_h": 550,
+        "left_x": 90,
+        "right_x": 1418,
+        "grounded": true,
+        "bottom_offset": 20
+      }
+    },
+    {
+      "slide_number": 2,
+      "type": "content",
+      "format": "format_1",
+      "slug": "superpowers",
+      "title": "1. Superpowers",
+      "screenshot": "post-automation/content/2026-11/09/screenshots/slide_2_superpowers.png",
+      "body": [
+        "Khung AI Agent kiểm thử và tự rà soát",
+        "mọi dòng code trước khi báo hoàn thành."
+      ],
+      "character_file": "02_superpowers.png",
+      "character_h": 510
+    },
+    {
+      "slide_number": 3,
+      "type": "content",
+      "format": "format_1",
+      "slug": "firecrawl",
+      "title": "2. Firecrawl",
+      "screenshot": "post-automation/content/2026-11/09/screenshots/slide_3_firecrawl.png",
+      "body": [
+        "Biến toàn bộ trang web phức tạp",
+        "thành định dạng Markdown sạch tinh cho AI đọc."
+      ],
+      "character_file": "03_firecrawl.png",
+      "character_h": 510
+    },
+    {
+      "slide_number": 4,
+      "type": "content",
+      "format": "format_1",
+      "slug": "n8n",
+      "title": "3. n8n Automation",
+      "screenshot": "post-automation/content/2026-11/09/screenshots/slide_4_n8n.png",
+      "body": [
+        "Tự động hóa luồng công việc qua 1.500+ app,",
+        "hoàn toàn miễn phí khi tự host trên server riêng."
+      ],
+      "character_file": "04_n8n.png",
+      "character_h": 510
+    },
+    {
+      "slide_number": 5,
+      "type": "content",
+      "format": "format_1",
+      "slug": "twenty",
+      "title": "4. Twenty CRM",
+      "screenshot": "post-automation/content/2026-11/09/screenshots/slide_5_twenty.png",
+      "body": [
+        "Hệ thống quản lý khách hàng mã nguồn mở số 1,",
+        "làm chủ 100% dữ liệu mà không tốn phí thuê bao."
+      ],
+      "character_file": "05_twenty.png",
+      "character_h": 510
+    },
+    {
+      "slide_number": 6,
+      "type": "content",
+      "format": "format_1",
+      "slug": "calcom",
+      "title": "5. Cal.com",
+      "screenshot": "post-automation/content/2026-11/09/screenshots/slide_6_calcom.png",
+      "body": [
+        "Đặt lịch hẹn thông minh thay thế Calendly,",
+        "tự động hóa kết nối Zoom và Google Calendar."
+      ],
+      "character_file": "06_calcom.png",
+      "character_h": 510
+    },
+    {
+      "slide_number": 7,
+      "type": "content",
+      "format": "format_1",
+      "slug": "posthog",
+      "title": "6. PostHog",
+      "screenshot": "post-automation/content/2026-11/09/screenshots/slide_7_posthog.png",
+      "body": [
+        "Phân tích sản phẩm và ghi hình thao tác người dùng,",
+        "thay thế trọn bộ Mixpanel và Amplitude đắt đỏ."
+      ],
+      "character_file": "07_posthog.png",
+      "character_h": 510
+    },
+    {
+      "slide_number": 8,
+      "type": "content",
+      "format": "format_1",
+      "slug": "documenso",
+      "title": "7. Documenso",
+      "screenshot": "post-automation/content/2026-11/09/screenshots/slide_8_documenso.png",
+      "body": [
+        "Ký hợp đồng và tài liệu điện tử bảo mật,",
+        "thay thế DocuSign mà không giới hạn số lượng chữ ký."
+      ],
+      "character_file": "08_documenso.png",
+      "character_h": 510
+    },
+    {
+      "slide_number": 9,
+      "type": "content",
+      "format": "format_1",
+      "slug": "formbricks",
+      "title": "8. Formbricks",
+      "screenshot": "post-automation/content/2026-11/09/screenshots/slide_9_formbricks.png",
+      "body": [
+        "Khảo sát trải nghiệm khách hàng thay Typeform,",
+        "tích hợp thẳng vào website để lắng nghe người dùng."
+      ],
+      "character_file": "09_formbricks.png",
+      "character_h": 510
+    },
+    {
+      "slide_number": 10,
+      "type": "content",
+      "format": "format_1",
+      "slug": "appflowy",
+      "title": "9. AppFlowy",
+      "screenshot": "post-automation/content/2026-11/09/screenshots/slide_10_appflowy.png",
+      "body": [
+        "Không gian ghi chú và quản lý dự án thay Notion,",
+        "lưu trữ dữ liệu offline và hỗ trợ AI bảo mật 100%."
+      ],
+      "character_file": "10_appflowy.png",
+      "character_h": 510
+    },
+    {
+      "slide_number": 11,
+      "type": "content",
+      "format": "format_1",
+      "slug": "fastapi",
+      "title": "10. FastAPI Core",
+      "screenshot": "post-automation/content/2026-11/09/screenshots/slide_11_fastapi.png",
+      "body": [
+        "Khung backend chuẩn tốc độ cao cho ứng dụng AI,",
+        "xử lý hàng triệu request với tài nguyên tối thiểu."
+      ],
+      "character_file": "11_fastapi.png",
+      "character_h": 510
+    },
+    {
+      "slide_number": 12,
+      "type": "cta",
+      "format": "format_2",
+      "slug": "cta_follow",
+      "title": "Lưu lại & Triển khai",
+      "body": [
+        "Lưu lại 10 repo này để tiết kiệm hàng ngàn USD.",
+        "Follow @minhkwan để cập nhật công nghệ mỗi ngày!"
+      ],
+      "character_file": "12_cta.png",
+      "character_h": 650,
+      "accent": "Tiết kiệm hàng ngàn USD",
+      "brand": {
+        "type": "follow",
+        "label": "Follow"
+      }
+    }
+  ]
+}

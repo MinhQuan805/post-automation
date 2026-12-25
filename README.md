@@ -78,3 +78,23 @@ python post-automation/generate.py --date 2026-11-07
 # 3. Chỉ định trực tiếp file cấu hình
 python post-automation/generate.py --post post-automation/content/2026-11/07/post.json
 ```
+
+## 4. Format 4 — Hai lựa chọn
+
+Mỗi slide có hai cảnh xếp dọc. Cảnh trên đưa ra lựa chọn quen thuộc, cảnh dưới đưa ra một cách khác để dùng cùng khoản tiền hoặc thời gian. Mở bài bằng một cặp dễ hiểu và dùng cùng bố cục cho CTA ở cuối. Số slide có thể thay đổi theo nội dung.
+
+Sao chép [mẫu Format 4](configs/TEMPLATE_FORMAT_4.json) thành `content/YYYY-MM/DD/post.json`. Đổi `date`, `post_id`, nội dung và đường dẫn ảnh mẫu trước khi chạy. Mỗi slide có đúng hai phần tử trong `scenes`, theo thứ tự trên rồi dưới.
+
+- `image` là đường dẫn đến ảnh nền của cảnh. Có thể dùng đường dẫn tuyệt đối hoặc đường dẫn từ thư mục `post-automation`. Ảnh được cắt giữa để lấp đầy khung ngang khoảng 1,7:1. Chuẩn bị ảnh chưa gắn chữ và đặt chi tiết chính gần giữa khung.
+- `text` là một dòng ngắn cho mỗi cảnh. Renderer đặt chữ trắng trên nền tối dần để giữ độ tương phản.
+- `logo` là đường dẫn ảnh tùy chọn, ưu tiên PNG trong suốt. Logo nằm bên trái dòng chữ.
+
+Chạy từ thư mục cha của `post-automation`.
+
+```bash
+python post-automation/generate.py --date YYYY-MM-DD
+```
+
+## 5. Format 2 — Đồ họa minh họa
+
+Slide nội dung có thể dùng biểu đồ thanh, sơ đồ tư duy hoặc bảng. Thêm `graphic` vào slide để chọn một preset hoặc truyền dữ liệu của bài. Mascot tự thu theo khoảng trống dưới phần chữ. [Xem thư viện visual và mẫu cấu hình](assets/visuals/README.md).

@@ -1,0 +1,505 @@
+[
+  {
+    "name": "Andrej Karpathy",
+    "category": "ai-tech",
+    "profile": "https://en.wikipedia.org/wiki/Andrej_Karpathy",
+    "file": "ai-tech/andrej-karpathy-cutout.png",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAndrej_Karpathy%2C_OpenAI.png",
+    "credit": "Gladwin Analytics",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "restrictions": "",
+    "description": "English: Andrej Karpathy, OpenAI",
+    "size": [
+      493,
+      588
+    ],
+    "type": "portrait",
+    "processing": "ImageGen cutout from source"
+  },
+  {
+    "name": "Dario Amodei",
+    "category": "ai-tech",
+    "profile": "https://en.wikipedia.org/wiki/Dario_Amodei",
+    "file": "ai-tech/dario-amodei-cutout.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_01_(cropped).jpg",
+    "credit": "TechCrunch",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "restrictions": "",
+    "description": "Dario Amodei at TechCrunch Disrupt 2023",
+    "size": [
+      575,
+      591
+    ],
+    "type": "portrait",
+    "processing": "ImageGen cutout from source"
+  },
+  {
+    "name": "Demis Hassabis",
+    "category": "ai-tech",
+    "profile": "https://en.wikipedia.org/wiki/Demis_Hassabis",
+    "file": "ai-tech/demis-hassabis-cutout.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Demis_Hassabis,_2024_Nobel_Prize_Laureate_in_Chemistry_7_(cropped).jpg",
+    "credit": "John Sears",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "restrictions": "",
+    "description": "Demis Hassabis of the United Kingdom, 2024 Nobel Prize Laureate in Chemistry, at the 2024 Nobel Prize week in Stockholm, Sweden",
+    "size": [
+      575,
+      584
+    ],
+    "type": "portrait",
+    "processing": "ImageGen cutout from source"
+  },
+  {
+    "name": "Fei-Fei Li",
+    "category": "ai-tech",
+    "profile": "https://en.wikipedia.org/wiki/Fei-Fei_Li",
+    "file": "ai-tech/fei-fei-li-cutout.png",
+    "source": "https://commons.wikimedia.org/wiki/File%3AFei-Fei_Li_at_AI_for_Good_2017.jpg",
+    "credit": "ITU Pictures",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "restrictions": "",
+    "description": "English: Fei-Fei Li speaking at AI for Good 2017",
+    "size": [
+      541,
+      594
+    ],
+    "type": "portrait",
+    "processing": "ImageGen cutout from source"
+  },
+  {
+    "name": "Jensen Huang",
+    "category": "ai-tech",
+    "profile": "https://en.wikipedia.org/wiki/Jensen_Huang",
+    "file": "ai-tech/jensen-huang-cutout.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+    "credit": "Anderseidesvik",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "restrictions": "personality",
+    "description": "Jensen Huang, founder and CEO of Nvidia, during a fireside chat in Stanford University's CS 153 course on April 30, 2026.",
+    "size": [
+      556,
+      602
+    ],
+    "type": "portrait",
+    "processing": "ImageGen cutout from source"
+  },
+  {
+    "name": "Lisa Su",
+    "category": "ai-tech",
+    "profile": "https://en.wikipedia.org/wiki/Lisa_Su",
+    "file": "ai-tech/lisa-su-cutout.png",
+    "source": "https://commons.wikimedia.org/wiki/File%3ASXSW-2024-alih-OB7A0861-Lisa_Su_%28cropped_2%29.jpg",
+    "credit": "Fuzheado",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "restrictions": "",
+    "description": "English: South by Southwest Conference, Austin, Texas, March 11, 2024 - Lisa Su",
+    "size": [
+      559,
+      601
+    ],
+    "type": "portrait",
+    "processing": "ImageGen cutout from source"
+  },
+  {
+    "name": "Sam Altman",
+    "category": "ai-tech",
+    "profile": "https://en.wikipedia.org/wiki/Sam_Altman",
+    "file": "ai-tech/sam-altman-cutout.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Meeting_with_Masayoshi_Son_and_Sam_Altman_(February_3,_2025)_(3x4_cropped_on_Altman).jpg",
+    "credit": "首相官邸ホームページ / Office of the Prime Minister of Japan Official Website",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "restrictions": "",
+    "description": "On February 3, 2025 (Reiwa 7), Shigeru Ishiba (then Prime Minister of Japan) met with Masayoshi Son and Sam Altman at the Prime Minister's Residence.",
+    "size": [
+      556,
+      599
+    ],
+    "type": "portrait",
+    "processing": "ImageGen cutout from source"
+  },
+  {
+    "name": "Satya Nadella",
+    "category": "ai-tech",
+    "profile": "https://en.wikipedia.org/wiki/Satya_Nadella",
+    "file": "ai-tech/satya-nadella-cutout.png",
+    "source": "https://commons.wikimedia.org/wiki/File%3AMS-Exec-Nadella-Satya-2017-08-31-22_%28cropped%29.jpg",
+    "credit": "Brian Smale and Microsoft",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "restrictions": "",
+    "description": "English: Microsoft CEO Satya Nadella",
+    "size": [
+      562,
+      597
+    ],
+    "type": "portrait",
+    "processing": "ImageGen cutout from source"
+  },
+  {
+    "name": "Sundar Pichai",
+    "category": "ai-tech",
+    "profile": "https://en.wikipedia.org/wiki/Sundar_Pichai",
+    "file": "ai-tech/sundar-pichai-cutout.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Sundar_Pichai_-_2023_(cropped).jpg",
+    "credit": "Photographer: Lukasz Kobus (European Commission)",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "restrictions": "",
+    "description": "Sundar Pichai, CEO of Google.",
+    "size": [
+      557,
+      586
+    ],
+    "type": "portrait",
+    "processing": "ImageGen cutout from source"
+  },
+  {
+    "name": "Yann LeCun",
+    "category": "ai-tech",
+    "profile": "https://en.wikipedia.org/wiki/Yann_LeCun",
+    "file": "ai-tech/yann-lecun-cutout.png",
+    "source": "https://commons.wikimedia.org/wiki/File%3ALaura_Chaubard_%26_Yann_Le_Cun_-_2024_%2853814052697%29_%28cropped%29.jpg",
+    "credit": "Jérémy Barande ( fl. 2018) Alternative names User:Barande Description French photographer Work period 2018 Authority file : Q29876735 creator QS:P170,Q29876735",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "restrictions": "",
+    "description": "Français : Cérémonie de Remise des Diplômes – Maison des Polytechniciens lundi 24 juin 2024 M2023 - Remise des diplômes de la 7ème promotion. Parrain de la promotion : Yann Le Cun, Scientifique en Chef pour l'IA à Meta et Professeur d'informatique et de science des données à New York University et Laura Chaubard, Directrice générale et Présidente p",
+    "size": [
+      557,
+      594
+    ],
+    "type": "portrait",
+    "processing": "ImageGen cutout from source"
+  },
+  {
+    "name": "Bernard Arnault",
+    "category": "business-finance",
+    "profile": "https://en.wikipedia.org/wiki/Bernard_Arnault",
+    "file": "business-finance/bernard-arnault-cutout.png",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABernard_Arnault_%283%29_-_2017_%28cropped%29.jpg",
+    "credit": "Jérémy Barande",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "restrictions": "",
+    "description": "Français : Conférence à l'Ecole polytechnique de Bernard Arnault \"LVMH, la construction d'un leader mondial Français\" English: Conference at the Ecole polytechnique of Bernard Arnault \"LVMH: construction of a worldwide French leader\"",
+    "size": [
+      562,
+      616
+    ],
+    "type": "portrait",
+    "processing": "ImageGen cutout from source"
+  },
+  {
+    "name": "Bill Gates",
+    "category": "business-finance",
+    "profile": "https://en.wikipedia.org/wiki/Bill_Gates",
+    "file": "business-finance/bill-gates-cutout.png",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABill_Gates_at_the_European_Commission_-_P067383-987995_%28cropped%29_5.jpg",
+    "credit": "Bogdan Hoyaux / European Union",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "restrictions": "",
+    "description": "English: On 25 June 2025, Ursula von der Leyen, President of the European Commission, receives Bill Gates, Co-Chair of the Gates Foundation, Founder of Gates Ventures, and Chairman of Breakthrough Energy, ahead of the Gavi High-Level Pledging Summit 2025.\nThe day after, some more College members receive him, indeed Wopke Hoekstra, European Commissi",
+    "size": [
+      575,
+      609
+    ],
+    "type": "portrait",
+    "processing": "ImageGen cutout from source"
+  },
+  {
+    "name": "Elon Musk",
+    "category": "business-finance",
+    "profile": "https://en.wikipedia.org/wiki/Elon_Musk",
+    "file": "business-finance/elon-musk-cutout.png",
+    "source": "https://commons.wikimedia.org/wiki/File%3AElon_Musk_-_54820081119_%283x4_cropped%2C_Rule_of_thirds%29.jpg",
+    "credit": "Gage Skidmore",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "restrictions": "",
+    "description": "English: Elon Musk at the Memorial for Charlie Kirk at State Farm Stadium in Glendale, Arizona.",
+    "size": [
+      561,
+      593
+    ],
+    "type": "portrait",
+    "processing": "ImageGen cutout from source"
+  },
+  {
+    "name": "Jack Ma",
+    "category": "business-finance",
+    "profile": "https://en.wikipedia.org/wiki/Jack_Ma",
+    "file": "business-finance/jack-ma-cutout.png",
+    "source": "https://commons.wikimedia.org/wiki/File%3A20th_Anniversary_Schwab_Foundation_Gala_Dinner_%2844887783681%29_%28cropped%29.jpg",
+    "credit": "Foundations World Economic Forum",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "restrictions": "",
+    "description": "Jack Ma attends the 20th Anniversary Schwab Foundation Gala Dinner on September 23, 2018 in New York, NY USA. Copyright by World Economic Forum / Ben Hider",
+    "size": [
+      563,
+      573
+    ],
+    "type": "portrait",
+    "processing": "ImageGen cutout from source"
+  },
+  {
+    "name": "Jamie Dimon",
+    "category": "business-finance",
+    "profile": "https://en.wikipedia.org/wiki/Jamie_Dimon",
+    "file": "business-finance/jamie-dimon-cutout.png",
+    "source": "https://commons.wikimedia.org/wiki/File%3AChancellor_Rachel_Reeves_meets_Jamie_Dimon_%2854838700663%29_%28cropped%29_%28cropped%29.jpg",
+    "credit": "Lauren Hurley / No 10 Downing Street",
+    "license": "OGL 3",
+    "license_url": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3",
+    "restrictions": "",
+    "description": "English: 07/10/2025. London, United Kingdom. Chancellor Rachel Reeves meets CEO of JPMorgan Chase Jamie Dimon for a bilateral meeting in 11 Downing Street. Picture by Lauren Hurley / No 10 Downing Street",
+    "size": [
+      570,
+      606
+    ],
+    "type": "portrait",
+    "processing": "ImageGen cutout from source"
+  },
+  {
+    "name": "Jeff Bezos",
+    "category": "business-finance",
+    "profile": "https://en.wikipedia.org/wiki/Jeff_Bezos",
+    "file": "business-finance/jeff-bezos-cutout.png",
+    "source": "https://commons.wikimedia.org/wiki/File%3A260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_%283x4_cropped_on_Bezos_and_rotated%29.jpg",
+    "credit": "SECWAR",
+    "license": "Public domain",
+    "license_url": "",
+    "restrictions": "",
+    "description": "English: Secretary of War Pete Hegseth is greeted by Blue Origin Founder Jeff Bezos and Blue Origin CEO David Limp upon his arrival at Blue Origin, as part of his Arsenal of Freedom Tour, Cape Canaveral, Fla., Feb. 2, 2026. (DoW photo by U.S. Navy Petty Officer 1st Class Alexander Kubitza)",
+    "size": [
+      574,
+      604
+    ],
+    "type": "portrait",
+    "processing": "ImageGen cutout from source"
+  },
+  {
+    "name": "Mark Zuckerberg",
+    "category": "business-finance",
+    "profile": "https://en.wikipedia.org/wiki/Mark_Zuckerberg",
+    "file": "business-finance/mark-zuckerberg-cutout.png",
+    "source": "https://commons.wikimedia.org/wiki/File%3AP20260929DT-1655_%2855561811540%29_%28cropped_2%29.jpg",
+    "credit": "The White House",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "restrictions": "",
+    "description": "President Donald J. Trump hosts a luncheon on Super Intelligence (AI) in the East Room of the White House, Tuesday, September 29, 2026.(Official White House Photo by Daniel Torok)",
+    "size": [
+      534,
+      597
+    ],
+    "type": "portrait",
+    "processing": "ImageGen cutout from source"
+  },
+  {
+    "name": "Melanie Perkins",
+    "category": "business-finance",
+    "profile": "https://en.wikipedia.org/wiki/Melanie_Perkins",
+    "file": "business-finance/melanie-perkins-cutout.png",
+    "source": "https://commons.wikimedia.org/wiki/File%3AM_Perkins.jpg",
+    "credit": "Melanie Perkins",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "restrictions": "",
+    "description": "English: Melanie Perkins, CEO of Canva",
+    "size": [
+      462,
+      594
+    ],
+    "type": "portrait",
+    "processing": "ImageGen cutout from source"
+  },
+  {
+    "name": "Tim Cook",
+    "category": "business-finance",
+    "profile": "https://en.wikipedia.org/wiki/Tim_Cook",
+    "file": "business-finance/tim-cook-cutout.png",
+    "source": "https://commons.wikimedia.org/wiki/File%3ATim_Cook_in_New_York_City_-_2026_%28cropped%29.jpg",
+    "credit": "Dati Bendo / European Union",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "restrictions": "",
+    "description": "English: Tim Cook, Ursula von der Leyen, from left to right",
+    "size": [
+      552,
+      595
+    ],
+    "type": "portrait",
+    "processing": "ImageGen cutout from source"
+  },
+  {
+    "name": "Warren Buffett",
+    "category": "business-finance",
+    "profile": "https://en.wikipedia.org/wiki/Warren_Buffett",
+    "file": "business-finance/warren-buffett-cutout.png",
+    "source": "https://commons.wikimedia.org/wiki/File%3AWarren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg",
+    "credit": "USA International Trade Administration",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "restrictions": "",
+    "description": "English: Warren Buffett at the 2015 SelectUSA Investment Summit",
+    "size": [
+      551,
+      599
+    ],
+    "type": "portrait",
+    "processing": "ImageGen cutout from source"
+  },
+  {
+    "name": "Khaby Lame Gesture",
+    "category": "creators-media",
+    "type": "meme",
+    "file": "creators-media/khaby-lame-gesture-cutout.png",
+    "source": "https://i.imgflip.com/5axusj.png",
+    "context": "https://imgflip.com/memesearch?q=Khaby+Lame",
+    "size": [
+      603,
+      615
+    ],
+    "processing": "ImageGen cutout from source"
+  },
+  {
+    "name": "Leonardo Dicaprio Gatsby Toast",
+    "category": "film-tv",
+    "type": "meme",
+    "file": "film-tv/leonardo-dicaprio-gatsby-toast-cutout.png",
+    "source": "../leonardo_toast_cutout.png",
+    "context": "https://knowyourmeme.com/memes/great-gatsby-reaction-leonardo-dicaprio-toast",
+    "size": [
+      612,
+      408
+    ],
+    "processing": "existing cutout"
+  },
+  {
+    "name": "Leonardo Dicaprio Laughing",
+    "category": "film-tv",
+    "type": "meme",
+    "file": "film-tv/leonardo-dicaprio-laughing-cutout.png",
+    "source": "https://i.imgflip.com/4acd7j.png",
+    "context": "https://knowyourmeme.com/memes/leonardo-dicaprio-laughing",
+    "size": [
+      576,
+      564
+    ],
+    "processing": "ImageGen cutout from source"
+  },
+  {
+    "name": "Leonardo Dicaprio Pointing",
+    "category": "film-tv",
+    "type": "meme",
+    "file": "film-tv/leonardo-dicaprio-pointing-cutout.png",
+    "source": "https://i.imgflip.com/3vtsmc.jpg",
+    "context": "https://imgflip.com/memesearch?q=Leonardo+DiCaprio+pointing",
+    "size": [
+      493,
+      567
+    ],
+    "processing": "ImageGen cutout from source"
+  },
+  {
+    "name": "Pedro Pascal Sandwich",
+    "category": "film-tv",
+    "type": "meme",
+    "file": "film-tv/pedro-pascal-sandwich-cutout.png",
+    "source": "https://i.imgflip.com/7fj3pz.png",
+    "context": "https://imgflip.com/memesearch?q=Pedro+Pascal+eating+sandwich",
+    "size": [
+      472,
+      644
+    ],
+    "processing": "ImageGen cutout from source"
+  },
+  {
+    "name": "Ryan Gosling Drive",
+    "category": "film-tv",
+    "type": "meme",
+    "file": "film-tv/ryan-gosling-drive-cutout.png",
+    "source": "https://i.imgflip.com/89dpuu.png",
+    "context": "https://imgflip.com/memesearch?q=Ryan+Gosling+Drive",
+    "size": [
+      631,
+      613
+    ],
+    "processing": "ImageGen cutout from source"
+  },
+  {
+    "name": "Sad Keanu",
+    "category": "film-tv",
+    "type": "meme",
+    "file": "film-tv/sad-keanu-cutout.png",
+    "source": "https://i.imgflip.com/26h9.jpg",
+    "context": "https://imgflip.com/memesearch?q=Sad+Keanu",
+    "size": [
+      411,
+      644
+    ],
+    "processing": "ImageGen cutout from source"
+  },
+  {
+    "name": "The Rock Eyebrow",
+    "category": "film-tv",
+    "type": "meme",
+    "file": "film-tv/the-rock-eyebrow-cutout.png",
+    "source": "https://i.imgflip.com/5vui7b.png",
+    "context": "https://imgflip.com/memesearch?q=The+Rock+eyebrow+raise",
+    "size": [
+      616,
+      622
+    ],
+    "processing": "ImageGen cutout from source"
+  },
+  {
+    "name": "Gordon Ramsay Idiot Sandwich",
+    "category": "tv-personalities",
+    "type": "meme",
+    "file": "tv-personalities/gordon-ramsay-idiot-sandwich-cutout.png",
+    "source": "https://i.imgflip.com/1nuvsz.jpg",
+    "context": "https://imgflip.com/memesearch?q=Idiot+Sandwich",
+    "size": [
+      637,
+      600
+    ],
+    "processing": "ImageGen cutout from source"
+  },
+  {
+    "name": "Sam Altman · Thẻ khách",
+    "category": "ai-tech",
+    "type": "meme",
+    "file": "ai-tech/memes/sam-altman-guest-badge-cutout.png",
+    "source": "https://i.kym-cdn.com/photos/images/original/002/818/517/0ab.png",
+    "context": "https://knowyourmeme.com/photos/2818517-sam-altman-sama",
+    "processing": "ImageGen cutout from source",
+    "size": [
+      1105,
+      1423
+    ]
+  },
+  {
+    "name": "Mark Zuckerberg · Lướt sóng",
+    "category": "business-finance",
+    "type": "meme",
+    "file": "business-finance/memes/mark-zuckerberg-sunscreen-cutout.png",
+    "source": "https://i.kym-cdn.com/photos/images/newsfeed/001/874/624/fd8.png",
+    "context": "https://knowyourmeme.com/photos/1874624-white-sunscreen-face-mark-zuckerberg",
+    "processing": "ImageGen cutout from source",
+    "size": [
+      1123,
+      1401
+    ]
+  }
+]

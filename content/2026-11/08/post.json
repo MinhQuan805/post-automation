@@ -14,12 +14,16 @@
       "cover_trio": {
         "left": "post-automation/assets/celebrities/steve_jobs_cutout.png",
         "right": "post-automation/assets/celebrities/elon_musk_tuxedo_cutout.png",
-        "center": "post-automation/assets/characters/posts/post_02_crm_retention/06_cta_follow.png",
-        "left_h": 600,
-        "right_h": 600,
-        "center_h": 500,
-        "left_x": 140
-      }
+        "center": "post-automation/assets/characters/library/posts/post_02_crm_retention/02_apple_laptop.png",
+        "left_h": 680,
+        "right_h": 680,
+        "center_h": 530,
+        "left_x": 140,
+        "right_x": 1428,
+        "grounded": false
+      },
+      "title_y": 540,
+      "accent_y": 760
     },
     {
       "slide_number": 2,
@@ -35,7 +39,8 @@
         "Họ không mua một chiếc máy mới.",
         "Họ mua sự liền mạch không bao giờ muốn rời đi."
       ],
-      "character_file": "02_apple_laptop.png"
+      "character_file": "02_apple_laptop.png",
+      "format": "format_2"
     },
     {
       "slide_number": 3,
@@ -51,7 +56,8 @@
         "Họ không mua phần mềm lưu dữ liệu.",
         "Họ mua cảm giác làm chủ dòng doanh thu."
       ],
-      "character_file": "03_hubspot_crm.png"
+      "character_file": "03_hubspot_crm.png",
+      "format": "format_2"
     },
     {
       "slide_number": 4,
@@ -67,7 +73,8 @@
         "Họ không mua những video bài giảng.",
         "Họ mua cảm giác thuộc về một cộng đồng cùng chí hướng."
       ],
-      "character_file": "04_skool_community.png"
+      "character_file": "04_skool_community.png",
+      "format": "format_2"
     },
     {
       "slide_number": 5,
@@ -83,7 +90,8 @@
         "Khách hàng hiếm khi rời đi vì đối thủ rẻ hơn.",
         "Họ rời đi vì cảm giác mình không còn quan trọng."
       ],
-      "character_file": "05_aftercare_care.png"
+      "character_file": "05_aftercare_care.png",
+      "format": "format_2"
     },
     {
       "slide_number": 6,
@@ -99,7 +107,9 @@
         "Tìm khách mới đắt gấp 5 lần giữ khách cũ.",
         "Lưu lại & theo dõi kênh để học kinh doanh mỗi ngày."
       ],
-      "character_file": "06_cta_follow.png"
+      "character_file": "06_cta_follow.png",
+      "format": "format_2"
     }
-  ]
+  ],
+  "format": "format_2"
 }

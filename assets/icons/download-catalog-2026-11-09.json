@@ -1,0 +1,536 @@
+[
+  {
+    "file": "docker.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/docker.svg"
+  },
+  {
+    "file": "kubernetes.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/kubernetes.svg"
+  },
+  {
+    "file": "git.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/git.svg"
+  },
+  {
+    "file": "github-actions.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/githubactions.svg"
+  },
+  {
+    "file": "gitlab.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/gitlab.svg"
+  },
+  {
+    "file": "bitbucket.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/bitbucket.svg"
+  },
+  {
+    "file": "postgresql.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/postgresql.svg"
+  },
+  {
+    "file": "mysql.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/mysql.svg"
+  },
+  {
+    "file": "mongodb.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/mongodb.svg"
+  },
+  {
+    "file": "redis.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/redis.svg"
+  },
+  {
+    "file": "sqlite.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/sqlite.svg"
+  },
+  {
+    "file": "snowflake.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/snowflake.svg"
+  },
+  {
+    "file": "databricks.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/databricks.svg"
+  },
+  {
+    "file": "cloudflare.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/cloudflare.svg"
+  },
+  {
+    "file": "digitalocean.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/digitalocean.svg"
+  },
+  {
+    "file": "firebase.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/firebase.svg"
+  },
+  {
+    "file": "typescript.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/typescript.svg"
+  },
+  {
+    "file": "next-js.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/nextdotjs.svg"
+  },
+  {
+    "file": "node-js.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/nodedotjs.svg"
+  },
+  {
+    "file": "vue-js.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/vuedotjs.svg"
+  },
+  {
+    "file": "svelte.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/svelte.svg"
+  },
+  {
+    "file": "tailwind-css.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/tailwindcss.svg"
+  },
+  {
+    "file": "shadcn-ui.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/shadcnui.svg"
+  },
+  {
+    "file": "fastapi.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/fastapi.svg"
+  },
+  {
+    "file": "django.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/django.svg"
+  },
+  {
+    "file": "laravel.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/laravel.svg"
+  },
+  {
+    "file": "postman.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/postman.svg"
+  },
+  {
+    "file": "swagger.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/swagger.svg"
+  },
+  {
+    "file": "figma.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/figma.svg"
+  },
+  {
+    "file": "framer.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/framer.svg"
+  },
+  {
+    "file": "webflow.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/webflow.svg"
+  },
+  {
+    "file": "wordpress.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/wordpress.svg"
+  },
+  {
+    "file": "shopify.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/shopify.svg"
+  },
+  {
+    "file": "woocommerce.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/woocommerce.svg"
+  },
+  {
+    "file": "zapier.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/zapier.svg"
+  },
+  {
+    "file": "make.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/make.svg"
+  },
+  {
+    "file": "airtable.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/airtable.svg"
+  },
+  {
+    "file": "trello.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/trello.svg"
+  },
+  {
+    "file": "asana.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/asana.svg"
+  },
+  {
+    "file": "clickup.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/clickup.svg"
+  },
+  {
+    "file": "linear.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/linear.svg"
+  },
+  {
+    "file": "jira.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/jira.svg"
+  },
+  {
+    "file": "discord.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/discord.svg"
+  },
+  {
+    "file": "telegram.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/telegram.svg"
+  },
+  {
+    "file": "whatsapp.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/whatsapp.svg"
+  },
+  {
+    "file": "zoom.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/zoom.svg"
+  },
+  {
+    "file": "obs-studio.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/obsstudio.svg"
+  },
+  {
+    "file": "blender.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/blender.svg"
+  },
+  {
+    "file": "twitch.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/twitch.svg"
+  },
+  {
+    "file": "spotify.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/spotify.svg"
+  },
+  {
+    "file": "substack.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/substack.svg"
+  },
+  {
+    "file": "mailchimp.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/mailchimp.svg"
+  },
+  {
+    "file": "google-analytics.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/googleanalytics.svg"
+  },
+  {
+    "file": "google-tag-manager.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/googletagmanager.svg"
+  },
+  {
+    "file": "google-search-console.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/googlesearchconsole.svg"
+  },
+  {
+    "file": "semrush.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/semrush.svg"
+  },
+  {
+    "file": "quickbooks.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/quickbooks.svg"
+  },
+  {
+    "file": "ollama.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/ollama.svg"
+  },
+  {
+    "file": "lm-studio.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/lmstudio.svg"
+  },
+  {
+    "file": "mistral-ai.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/mistralai.svg"
+  },
+  {
+    "file": "openrouter.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/openrouter.svg"
+  },
+  {
+    "file": "langgraph.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/langgraph.svg"
+  },
+  {
+    "file": "jupyter.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/jupyter.svg"
+  },
+  {
+    "file": "pytorch.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/pytorch.svg"
+  },
+  {
+    "file": "tensorflow.png",
+    "status": "downloaded",
+    "family": "Simple Icons",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/tensorflow.svg"
+  },
+  {
+    "file": "lucide-bot.png",
+    "status": "downloaded",
+    "family": "Lucide",
+    "source": "https://lucide.dev/icons/bot"
+  },
+  {
+    "file": "lucide-workflow.png",
+    "status": "downloaded",
+    "family": "Lucide",
+    "source": "https://lucide.dev/icons/workflow"
+  },
+  {
+    "file": "lucide-brain-circuit.png",
+    "status": "downloaded",
+    "family": "Lucide",
+    "source": "https://lucide.dev/icons/brain-circuit"
+  },
+  {
+    "file": "lucide-chart-no-axes-combined.png",
+    "status": "downloaded",
+    "family": "Lucide",
+    "source": "https://lucide.dev/icons/chart-no-axes-combined"
+  },
+  {
+    "file": "lucide-database.png",
+    "status": "downloaded",
+    "family": "Lucide",
+    "source": "https://lucide.dev/icons/database"
+  },
+  {
+    "file": "lucide-receipt.png",
+    "status": "downloaded",
+    "family": "Lucide",
+    "source": "https://lucide.dev/icons/receipt"
+  },
+  {
+    "file": "lucide-shopping-cart.png",
+    "status": "downloaded",
+    "family": "Lucide",
+    "source": "https://lucide.dev/icons/shopping-cart"
+  },
+  {
+    "file": "lucide-megaphone.png",
+    "status": "downloaded",
+    "family": "Lucide",
+    "source": "https://lucide.dev/icons/megaphone"
+  },
+  {
+    "file": "lucide-target.png",
+    "status": "downloaded",
+    "family": "Lucide",
+    "source": "https://lucide.dev/icons/target"
+  },
+  {
+    "file": "lucide-shield-check.png",
+    "status": "downloaded",
+    "family": "Lucide",
+    "source": "https://lucide.dev/icons/shield-check"
+  },
+  {
+    "file": "lucide-user-round-search.png",
+    "status": "downloaded",
+    "family": "Lucide",
+    "source": "https://lucide.dev/icons/user-round-search"
+  },
+  {
+    "file": "lucide-list-checks.png",
+    "status": "downloaded",
+    "family": "Lucide",
+    "source": "https://lucide.dev/icons/list-checks"
+  },
+  {
+    "file": "lucide-clipboard-list.png",
+    "status": "downloaded",
+    "family": "Lucide",
+    "source": "https://lucide.dev/icons/clipboard-list"
+  },
+  {
+    "file": "lucide-lightbulb.png",
+    "status": "downloaded",
+    "family": "Lucide",
+    "source": "https://lucide.dev/icons/lightbulb"
+  },
+  {
+    "file": "lucide-video.png",
+    "status": "downloaded",
+    "family": "Lucide",
+    "source": "https://lucide.dev/icons/video"
+  },
+  {
+    "file": "lucide-rocket.png",
+    "status": "downloaded",
+    "family": "Lucide",
+    "source": "https://lucide.dev/icons/rocket"
+  },
+  {
+    "file": "lucide-network.png",
+    "status": "downloaded",
+    "family": "Lucide",
+    "source": "https://lucide.dev/icons/network"
+  },
+  {
+    "file": "lucide-plug.png",
+    "status": "downloaded",
+    "family": "Lucide",
+    "source": "https://lucide.dev/icons/plug"
+  },
+  {
+    "file": "lucide-layers.png",
+    "status": "downloaded",
+    "family": "Lucide",
+    "source": "https://lucide.dev/icons/layers"
+  },
+  {
+    "file": "canva.png",
+    "status": "downloaded",
+    "family": "Devicon",
+    "source": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg"
+  },
+  {
+    "file": "slack.png",
+    "status": "downloaded",
+    "family": "SVG Logos",
+    "source": "https://api.iconify.design/logos/slack-icon.svg"
+  },
+  {
+    "file": "salesforce.png",
+    "status": "downloaded",
+    "family": "SVG Logos",
+    "source": "https://api.iconify.design/logos/salesforce.svg"
+  },
+  {
+    "file": "pipedrive.png",
+    "status": "downloaded",
+    "family": "SVG Logos",
+    "source": "https://api.iconify.design/logos/pipedrive.svg"
+  },
+  {
+    "file": "lucide-file-check.png",
+    "status": "downloaded",
+    "family": "Lucide",
+    "source": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/file-check.svg"
+  }
+]

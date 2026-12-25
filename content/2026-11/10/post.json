@@ -1,0 +1,96 @@
+{
+  "post_id": "post_05_landing_page_value_checklist",
+  "date": "2026-11-10",
+  "format": "format_2",
+  "title": "5 cách để landing page được chọn dù giá cao",
+  "author": "@minhkwan",
+  "caption": "Khách không so giá một landing page như so giá một món hàng. Họ đang cân xem gói đó có giúp họ ra quyết định nhanh và ít rủi ro hơn không.\n\nTrước khi gửi báo giá, kiểm tra lại: lời hứa đầu ra, phạm vi, mốc duyệt, bằng chứng và cách bàn giao.\n\nLưu bài để dùng cho báo giá tiếp theo.\n\n#minhkwan #landingpage #sales #marketing #business",
+  "slides": [
+    {
+      "slide_number": 1,
+      "type": "cover",
+      "title": "5 cách để landing page",
+      "accent": "được chọn dù giá cao",
+      "title_y": 430,
+      "accent_y": 810,
+      "show_underline": true,
+      "cover_trio": {
+        "left": "post-automation/assets/celebrities/steve_jobs_cutout.png",
+        "right": "post-automation/assets/celebrities/warren_buffett_cutout.png",
+        "center": "post-automation/content/2026-11/10/characters/01_cover_pricing.png",
+        "left_h": 680,
+        "right_h": 680,
+        "center_h": 700,
+        "left_x": 140,
+        "grounded": false,
+        "bottom_offset": 20
+      }
+    },
+    {
+      "slide_number": 2,
+      "type": "content",
+      "title": "1. Bán kết quả",
+      "accent": "Không bán một trang web",
+      "graphic_height": 400,
+      "graphic": {"type": "bar_chart", "items": [{"label": "Giao diện đẹp", "value": 25}, {"label": "Lead đủ chuẩn", "value": 100}], "max": 100},
+      "body": ["“Khách không mua landing page, họ mua số lead đủ chuẩn.”"],
+      "character_file": "post-automation/assets/characters/library/customer-research/09-insight.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 3,
+      "type": "content",
+      "title": "2. Gói phải có ranh giới",
+      "accent": "Khách biết mình nhận gì",
+      "graphic_height": 400,
+      "graphic": {"type": "process", "items": [{"step": "1", "label": "Copy"}, {"step": "2", "label": "Thiết kế"}, {"step": "3", "label": "Tracking"}]},
+      "body": ["“Khách dễ gật đầu hơn khi biết chính xác mình nhận gì.”"],
+      "character_file": "post-automation/assets/characters/library/business-system/01-process-map.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 4,
+      "type": "content",
+      "title": "3. Cho khách một mốc duyệt",
+      "accent": "Bản đầu sau 3 ngày",
+      "graphic_height": 400,
+      "graphic": {"type": "timeline", "items": [{"when": "Ngày 1", "label": "Brief"}, {"when": "Ngày 3", "label": "Bản đầu"}, {"when": "Ngày 5", "label": "Duyệt"}]},
+      "body": ["“Mốc duyệt rõ ràng giúp dự án chạy nhanh hơn.”"],
+      "character_file": "post-automation/assets/characters/library/automation/04-schedule.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 5,
+      "type": "content",
+      "title": "4. Tạo một bằng chứng",
+      "accent": "Test form trước khi ký",
+      "graphic_height": 400,
+      "graphic": {"type": "process", "items": [{"step": "1", "label": "Gửi form"}, {"step": "2", "label": "Nhận email"}, {"step": "3", "label": "Có lead"}]},
+      "body": ["“Đừng chỉ hứa, hãy cho khách thấy luồng chạy thật.”"],
+      "character_file": "post-automation/assets/characters/library/ai-evaluation/04-fact-check.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 6,
+      "type": "content",
+      "title": "5. Bàn giao để họ tự chạy",
+      "accent": "Không bị phụ thuộc",
+      "graphic_height": 400,
+      "graphic": {"type": "mind_map", "center": "Tự vận hành", "branches": ["Sửa nội dung", "Đọc số liệu", "Tối ưu đúng lúc"]},
+      "body": ["“Một landing page tốt giúp khách tự vận hành, không bị phụ thuộc.”"],
+      "character_file": "post-automation/assets/characters/library/business-system/03-handoff.png",
+      "character_h": 620
+    },
+    {
+      "slide_number": 7,
+      "type": "cta",
+      "title": "Trước khi gửi báo giá",
+      "accent": "Kiểm tra đủ 5 điều",
+      "graphic_height": 420,
+      "graphic": {"type": "list_cards", "items": [{"label": "Lời hứa đầu ra", "icon": "target"}, {"label": "Phạm vi và bàn giao", "icon": "handoff"}]},
+      "body": ["“Đủ 5 điều này, báo giá của bạn sẽ có giá trị hơn.”"],
+      "character_file": "post-automation/assets/characters/library/business-system/09-blueprint.png",
+      "character_h": 600
+    }
+  ]
+}

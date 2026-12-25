@@ -1,0 +1,7 @@
+Rào cản lớn nhất khi chưa biết code không phải là kỹ thuật, mà là ôm đồm quá nhiều tính năng ngay từ ngày đầu.
+
+Chỉ cần đi theo đúng 5 bước: chọn vấn đề nhỏ, tham khảo mẫu sẵn, mô tả cho AI Agent và nâng cấp từng phần một.
+
+Bạn đang ấp ủ ý tưởng app nhỏ nào muốn thử nghiệm tuần này?
+
+#minhkwan #vibecoding #claudecode #ai #buildinpublic

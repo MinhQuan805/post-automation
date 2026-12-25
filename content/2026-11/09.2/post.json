@@ -1,0 +1,172 @@
+{
+  "post_id": "post_04_ai_tools_solopreneur",
+  "date": "2026-11-10",
+  "format": "format_1",
+  "title": "6 công cụ AI — Solo mà vận hành như team 10",
+  "author": "@minhkwan",
+  "caption": "Bạn không cần học hết mọi công cụ AI cùng lúc.\n\nKhi làm một mình, đòn bẩy lớn nhất không phải là biết nhiều tool, mà là giao đúng việc cho đúng thế mạnh: nghiên cứu thì vào NotebookLM, viết thì mở Canvas, còn dựng web app thì để Lovable lo. Chọn đúng công cụ, bạn tiết kiệm được cả tuần loay hoay.\n\nKhâu nào trong công việc đang khiến bạn mất nhiều thời gian nhất?\n\n#minhkwan #ai #solopreneur #tools #productivity",
+  "slides": [
+    {
+      "slide_number": 1,
+      "type": "cover",
+      "title_lines": [
+        [
+          [
+            "6 công cụ AI",
+            "#A53F29"
+          ]
+        ],
+        [
+          [
+            "Solo mà vận hành",
+            "#1C1917"
+          ]
+        ],
+        [
+          [
+            "như ",
+            "#1C1917"
+          ],
+          [
+            "team 10",
+            "#A53F29"
+          ]
+        ]
+      ],
+      "title_y": 520,
+      "title_line_spacing": 175,
+      "cover_trio": {
+        "center": "post-automation/content/2026-11/10/characters/01_cover_ai_desk.png",
+        "center_h": 930,
+        "grounded": true,
+        "bottom_offset": 20
+      },
+      "top_logo": "business",
+      "icon_row": [
+        "claude",
+        "chatgpt",
+        "notebooklm",
+        "lovable",
+        "cursor",
+        "higgsfield"
+      ],
+      "icon_row_y": 1130,
+      "icon_h": 145
+    },
+    {
+      "slide_number": 2,
+      "type": "content",
+      "format": "format_1",
+      "slug": "claude",
+      "title": "1. Claude",
+      "screenshot": "post-automation/content/2026-11/10/screeenshots/claude.png",
+      "body": [
+        "Tư duy logic & dựng prototype.",
+        "Lập tài liệu, giải bài toán khó",
+        "và xem ngay demo trên Artifacts."
+      ],
+      "character_file": "02_claude.png",
+      "character_h": 510,
+      "screenshot_y": 455
+    },
+    {
+      "slide_number": 3,
+      "type": "content",
+      "format": "format_1",
+      "slug": "chatgpt",
+      "title": "2. ChatGPT",
+      "screenshot": "post-automation/content/2026-11/10/screeenshots/ChatGPT.png",
+      "body": [
+        "Biên tập nội dung với Canvas.",
+        "Lên nháp kịch bản, sales copy",
+        "và tinh chỉnh từng câu trực tiếp."
+      ],
+      "character_file": "06_chatgpt.png",
+      "character_h": 425,
+      "screenshot_y": 400,
+      "screenshot_h": 1193
+    },
+    {
+      "slide_number": 4,
+      "type": "content",
+      "format": "format_1",
+      "slug": "notebooklm",
+      "title": "3. NotebookLM",
+      "screenshot": "post-automation/content/2026-11/10/screeenshots/notebooklm.png",
+      "body": [
+        "Nghiên cứu & học tập chuyên sâu.",
+        "Tải tài liệu, hỏi đáp có trích dẫn",
+        "và nghe Audio Overview tóm tắt."
+      ],
+      "character_file": "03_notebooklm.png",
+      "character_h": 510,
+      "screenshot_y": 455
+    },
+    {
+      "slide_number": 5,
+      "type": "content",
+      "format": "format_1",
+      "slug": "lovable",
+      "title": "4. Lovable",
+      "screenshot": "post-automation/content/2026-11/10/screeenshots/lovable.png",
+      "body": [
+        "Dựng web app từ mô tả tự nhiên.",
+        "Tự tạo giao diện kèm database,",
+        "đồng bộ mã nguồn thẳng về GitHub."
+      ],
+      "character_file": "04_lovable.png",
+      "character_h": 510,
+      "screenshot_y": 455
+    },
+    {
+      "slide_number": 6,
+      "type": "content",
+      "format": "format_1",
+      "slug": "cursor",
+      "title": "5. Cursor",
+      "screenshot": "post-automation/content/2026-11/10/screeenshots/cursor.png",
+      "body": [
+        "Lập trình dự án với AI Agent.",
+        "Hiểu toàn bộ repo, sửa nhiều file",
+        "và tự chạy terminal để sửa lỗi."
+      ],
+      "character_file": "05_cursor.png",
+      "character_h": 510,
+      "screenshot_y": 455
+    },
+    {
+      "slide_number": 7,
+      "type": "content",
+      "format": "format_1",
+      "slug": "higgsfield",
+      "title": "6. Higgsfield",
+      "screenshot": "post-automation/content/2026-11/10/screeenshots/higgsfield.png",
+      "body": [
+        "Tạo video quảng cáo điện ảnh.",
+        "Biến ảnh sản phẩm thành video",
+        "với góc máy quay chuẩn đạo diễn."
+      ],
+      "character_file": "07_higgsfield.png",
+      "character_h": 510,
+      "screenshot_y": 455
+    },
+    {
+      "slide_number": 8,
+      "type": "cta",
+      "format": "format_2",
+      "slug": "cta",
+      "title": "Tuần này, việc nào",
+      "accent": "đang chặn bạn?",
+      "body": [
+        "Lưu bài và chọn đúng một công cụ",
+        "để thử giải quyết việc đó ngay."
+      ],
+      "brand": {
+        "type": "bookmark",
+        "logo_file": "post-automation/assets/icons/bookmark.png"
+      },
+      "character_file": "08_cta.png",
+      "character_h": 800
+    }
+  ]
+}

@@ -1,11 +1,29 @@
 {
-  "current_index": 1,
+  "current_index": 3,
   "history": [
     {
       "topic_id": "crm",
       "topic_name": "CRM & Giữ Chân Khách Hàng",
       "date": "2026-11-08",
       "completed_at": "2026-11-07T16:43:01.052068"
+    },
+    {
+      "topic_id": "github_repos",
+      "topic_name": "10 GitHub Repos Tiết Kiệm Tiền Mua Tool",
+      "date": "2026-11-09",
+      "completed_at": "2026-11-08T11:58:00.000000"
+    },
+    {
+      "topic_id": "ai_tools_solopreneur",
+      "topic_name": "6 Công Cụ AI Mới Nổi Cho Solopreneur",
+      "date": "2026-11-10",
+      "completed_at": "2026-11-09T08:52:00.000000"
+    },
+    {
+      "topic_id": "premium_pricing_paradox",
+      "topic_name": "Tâm Lý Định Giá: Không Mua Vì Giá Rẻ",
+      "date": "2026-11-11",
+      "completed_at": "2026-11-09T08:53:00.000000"
     }
   ]
 }

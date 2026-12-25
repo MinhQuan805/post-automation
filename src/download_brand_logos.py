@@ -13,6 +13,12 @@ import urllib.parse
 from PIL import Image
 import io
 
+if sys.stdout.encoding and sys.stdout.encoding.lower() != 'utf-8':
+    try:
+        sys.stdout.reconfigure(encoding='utf-8')
+    except Exception:
+        pass
+
 ICONS_DIR = "D:/Work/Marketing/Icon"
 ASSETS_BRANDS_DIR = "post-automation/assets/brands"
 

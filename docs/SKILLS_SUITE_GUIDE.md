@@ -29,6 +29,7 @@ graph TD
 ## 2. Chi Tiết Từng Skill Trong Bộ
 
 ### 1. `post-copywriting-psychology`
+- **Tài liệu nền tảng bắt buộc**: Bắt buộc đọc `post-automation/docs/Hệ thống Content.docx` (`D:\Work\Marketing\Post & Carousel\post-automation\docs\Hệ thống Content.docx`) để nắm vững toàn bộ chiến lược thương hiệu (@minhkwan & TailorFlow), nguyên tắc content nền tảng và văn phong trước khi viết.
 - **Mục tiêu**: Xây dựng nội dung chạm đúng tâm lý tiềm thức khách hàng.
 - **Công thức cốt lõi**:
   - Dòng 1: `Bán cho [Đối tượng]`

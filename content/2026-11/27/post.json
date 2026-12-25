@@ -1,0 +1,124 @@
+{
+  "post_id": "post_11_4_cong_cu_co_may_kinh_doanh_1_nguoi",
+  "date": "2026-11-23",
+  "title": "4 Công cụ xây dựng cỗ máy kinh doanh 1 người",
+  "author": "@minhkwan",
+  "format": "format_1",
+  "caption": "Để vận hành kinh doanh một mình trơn tru, bạn không cần hàng chục phần mềm phức tạp.\n\nBạn chỉ cần 4 trụ cột công nghệ vững chắc: 1 nơi quản lý tri thức, 1 cánh tay tự động hóa, 1 hệ thống kiểm soát tài chính và 1 trục dữ liệu khách hàng.\n\nLưu lại bộ 4 công cụ nền tảng để tinh gọn vận hành ngay hôm nay.\n\n#minhkwan #solopreneur #operations #notion #n8n #excel #businessautomation",
+  "slides": [
+    {
+      "slide_number": 1,
+      "type": "cover",
+      "title": "4 Công cụ lõi",
+      "accent": "Cỗ máy kinh doanh 1 người",
+      "title_y": 440,
+      "accent_y": 780,
+      "show_underline": true,
+      "icon_row": [
+        "notion",
+        "n8n",
+        "microsoft-excel",
+        "odoo"
+      ],
+      "icon_row_y": 1080,
+      "character_file": "post-automation/assets/characters/library/solopreneur-life/03-focus.png",
+      "character_h": 1020,
+      "bottom_offset": 15
+    },
+    {
+      "slide_number": 2,
+      "type": "content",
+      "format": "format_1",
+      "slug": "notion",
+      "title": "1. Notion Workspace",
+      "title_y": 140,
+      "screenshot": "post-automation/assets/screenshots/notion.png",
+      "screenshot_y": 440,
+      "screenshot_h": 1000,
+      "body": [
+        "Bộ não quản lý tri thức và quy trình.",
+        "Gom toàn bộ tài liệu dự án, SOP và mục tiêu vào một nơi."
+      ],
+      "character_file": "post-automation/assets/characters/library/learn-programming/03-notes.png",
+      "character_h": 520
+    },
+    {
+      "slide_number": 3,
+      "type": "content",
+      "format": "format_1",
+      "slug": "n8n",
+      "title": "2. n8n Workflow",
+      "title_y": 140,
+      "screenshot": "post-automation/assets/screenshots/n8n.jpg",
+      "screenshot_y": 440,
+      "screenshot_h": 1000,
+      "body": [
+        "Cánh tay tự động hóa chạy ngầm 24/7.",
+        "Tự động chuyển tiếp lead từ form sang bảng tính và xếp lịch."
+      ],
+      "character_file": "post-automation/assets/characters/library/automation/03-integration.png",
+      "character_h": 520
+    },
+    {
+      "slide_number": 4,
+      "type": "content",
+      "format": "format_1",
+      "slug": "excel",
+      "title": "3. Bảng tính Dòng tiền",
+      "title_y": 140,
+      "screenshot": "post-automation/assets/screenshots/excel.jpg",
+      "screenshot_y": 440,
+      "screenshot_h": 1000,
+      "body": [
+        "Bảng điều khiển tài chính và điểm hòa vốn.",
+        "Kiểm soát dòng tiền thực tế mỗi tuần, không bị ảo tưởng doanh thu."
+      ],
+      "character_file": "post-automation/assets/characters/library/data-analytics/04-dashboard.png",
+      "character_h": 520
+    },
+    {
+      "slide_number": 5,
+      "type": "content",
+      "format": "format_1",
+      "slug": "odoo",
+      "title": "4. Odoo Tinh Gọn",
+      "title_y": 140,
+      "screenshot": "post-automation/assets/screenshots/odoo.png",
+      "screenshot_y": 440,
+      "screenshot_h": 1000,
+      "body": [
+        "Trục xương sống kết nối bán hàng và kế toán.",
+        "Xuất hóa đơn, theo dõi công nợ và tiến độ bàn giao dịch vụ."
+      ],
+      "character_file": "post-automation/assets/characters/library/crm/06-deal-won.png",
+      "character_h": 520
+    },
+    {
+      "slide_number": 6,
+      "type": "cta",
+      "format": "format_2",
+      "title": "Vận hành tinh gọn",
+      "accent": "Hệ thống chuẩn trước khi mở rộng",
+      "graphic_height": 360,
+      "graphic": {
+        "type": "list_cards",
+        "items": [
+          {
+            "label": "Dùng ít công cụ nhưng kết nối sâu vào quy trình lõi",
+            "icon": "target"
+          },
+          {
+            "label": "Giải phóng 70% thời gian vụn vặt để phục vụ khách hàng",
+            "icon": "handoff"
+          }
+        ]
+      },
+      "body": [
+        "Lưu lại để từng bước tối giản cỗ máy kinh doanh."
+      ],
+      "character_file": "post-automation/assets/me.png",
+      "character_h": 1100,
+      "bottom_offset": 0
+    }
+  ]
+}

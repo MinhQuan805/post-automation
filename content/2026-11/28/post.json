@@ -1,0 +1,142 @@
+{
+  "post_id": "post_09_5_cong_cu_ai_thay_team_5_nguoi",
+  "date": "2026-11-21",
+  "title": "5 Công cụ AI thay thế nhân sự cho Solo Founder",
+  "author": "@minhkwan",
+  "format": "format_1",
+  "caption": "Làm việc một mình không có nghĩa là bạn phải gánh hết mọi việc bằng tay.\n\n5 công cụ AI này hoạt động như 5 nhân sự chuyên trách: từ viết code, đọc tài liệu, nghiên cứu thị trường đến dựng prototype sản phẩm trong vài phút.\n\nLưu lại để trang bị đòn bẩy công nghệ cho cỗ máy kinh doanh của bạn.\n\n#minhkwan #ai #solopreneur #aitools #productivity #businesssystems",
+  "slides": [
+    {
+      "slide_number": 1,
+      "type": "cover",
+      "title": "5 Công cụ AI",
+      "accent": "Thay thế cả team 5 người",
+      "title_y": 440,
+      "accent_y": 780,
+      "show_underline": true,
+      "icon_row": [
+        "cursor",
+        "claude",
+        "chatgpt",
+        "perplexity",
+        "notion"
+      ],
+      "icon_row_y": 1080,
+      "character_file": "post-automation/assets/characters/library/ai/01-prompt.png",
+      "character_h": 1020,
+      "bottom_offset": 15
+    },
+    {
+      "slide_number": 2,
+      "type": "content",
+      "format": "format_1",
+      "slug": "cursor",
+      "title": "1. Cursor AI",
+      "title_y": 140,
+      "screenshot": "post-automation/assets/screenshots/cursor.png",
+      "screenshot_y": 440,
+      "screenshot_h": 1000,
+      "body": [
+        "Thay 1 Lập trình viên Senior.",
+        "Tự động sinh code, sửa bug và giải thích logic cả dự án."
+      ],
+      "character_file": "post-automation/assets/characters/library/learn-programming/04-debug.png",
+      "character_h": 520
+    },
+    {
+      "slide_number": 3,
+      "type": "content",
+      "format": "format_1",
+      "slug": "claude",
+      "title": "2. Claude 3.5 Sonnet",
+      "title_y": 140,
+      "screenshot": "post-automation/assets/screenshots/claude.png",
+      "screenshot_y": 440,
+      "screenshot_h": 1000,
+      "body": [
+        "Thay 1 Chuyên viên Phân tích nghiệp vụ.",
+        "Bóc tách tài liệu phức tạp 50 trang trong 10 giây."
+      ],
+      "character_file": "post-automation/assets/characters/library/ai/02-context.png",
+      "character_h": 520
+    },
+    {
+      "slide_number": 4,
+      "type": "content",
+      "format": "format_1",
+      "slug": "perplexity",
+      "title": "3. Perplexity Pro",
+      "title_y": 140,
+      "screenshot": "post-automation/assets/screenshots/perplexity.png",
+      "screenshot_y": 440,
+      "screenshot_h": 1000,
+      "body": [
+        "Thay 1 Nghiên cứu viên thị trường.",
+        "Tìm kiếm dữ liệu thực tế kèm nguồn trích dẫn kiểm chứng."
+      ],
+      "character_file": "post-automation/assets/characters/library/ai/04-research.png",
+      "character_h": 520
+    },
+    {
+      "slide_number": 5,
+      "type": "content",
+      "format": "format_1",
+      "slug": "lovable",
+      "title": "4. Lovable AI",
+      "title_y": 140,
+      "screenshot": "post-automation/assets/screenshots/lovable.png",
+      "screenshot_y": 440,
+      "screenshot_h": 1000,
+      "body": [
+        "Thay 1 Designer & Frontend Developer.",
+        "Dựng giao diện và tính năng web app hoàn chỉnh từ prompt."
+      ],
+      "character_file": "post-automation/assets/characters/library/learn-programming/07-api.png",
+      "character_h": 520
+    },
+    {
+      "slide_number": 6,
+      "type": "content",
+      "format": "format_1",
+      "slug": "notebooklm",
+      "title": "5. NotebookLM",
+      "title_y": 140,
+      "screenshot": "post-automation/assets/screenshots/notebooklm.png",
+      "screenshot_y": 440,
+      "screenshot_h": 1000,
+      "body": [
+        "Thay 1 Trợ lý Đào tạo & Quản trị tri thức.",
+        "Biến tài liệu nội bộ thành trợ lý hỏi đáp thông minh."
+      ],
+      "character_file": "post-automation/assets/characters/library/learn-programming/01-study.png",
+      "character_h": 520
+    },
+    {
+      "slide_number": 7,
+      "type": "cta",
+      "format": "format_2",
+      "title": "Trang bị đòn bẩy",
+      "accent": "Chọn 1 công cụ thử ngay",
+      "graphic_height": 360,
+      "graphic": {
+        "type": "list_cards",
+        "items": [
+          {
+            "label": "Tập trung thử 1 tool giải quyết việc tốn giờ nhất",
+            "icon": "target"
+          },
+          {
+            "label": "Chuẩn hóa quy trình trước khi mở rộng quy mô",
+            "icon": "proof"
+          }
+        ]
+      },
+      "body": [
+        "Lưu lại danh sách để nâng cấp năng suất cá nhân."
+      ],
+      "character_file": "post-automation/assets/me.png",
+      "character_h": 1100,
+      "bottom_offset": 0
+    }
+  ]
+}

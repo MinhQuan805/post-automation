@@ -1,0 +1,7 @@
+Dành cả tháng để tự vibe code một hệ thống CRM từ con số 0 thường tốn nhiều công sức hơn bạn nghĩ.
+
+Thay vì viết lại từ đầu hoặc gồng mình trả phí thuê bao hàng tháng, bạn có thể lấy một nền tảng Open Source, chạy thử quy trình thật rồi chỉ code thêm phần còn thiếu.
+
+Bạn đang ưu tiên tự build, mua SaaS hay tự host Open Source?
+
+#minhkwan #vibecoding #opensource #crm #vps

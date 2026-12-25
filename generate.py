@@ -130,6 +130,8 @@ def generate_post(post_target=None):
     print(f"Tổng số slides: {len(slides)}")
     print(f"=======================================================\n")
 
+    post_format = post_data.get("format", "format_1")
+
     generated_files = []
     for s in slides:
         num = s.get("slide_number", 1)
@@ -137,7 +139,8 @@ def generate_post(post_target=None):
         out_fn = f"{post_date}-{num}.png"
         out_path = os.path.join(post_day_dir, out_fn)
 
-        renderer.render_slide(s, out_path, post_id=post_id)
+        slide_fmt = s.get("format") or post_format
+        renderer.render_slide(s, out_path, post_id=post_id, format_type=slide_fmt)
         generated_files.append(out_path)
 
     print(f"\n[Thành công] Đã tạo xong {len(generated_files)} slide 2K HD tại: {post_day_dir}")

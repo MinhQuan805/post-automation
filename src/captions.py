@@ -26,7 +26,7 @@ def generate_omnichannel_captions(post_data, output_dir):
     # =========================================================================
     # 1 MẪU ĐĂNG CHUNG SÁNG TẠO - NGUYÊN BẢN CHO MỌI NỀN TẢNG (THREADS, IG, TIKTOK, FB)
     # Tối ưu chuẩn Threads (< 500 ký tự), tuyệt đối không copy/dịch rập khuôn
-    # LƯU Ý BẮT BUỘC: KHÔNG dùng @minhkwan hay #minhkwan trong caption
+    # LƯU Ý BẮT BUỘC: KHÔNG dùng @minhkwan trong caption (hashtag #minhkwan luon dung dau dong hashtag)
     # (@minhkwan chỉ là dấu hiệu nhận diện trên slide ảnh, không tag trong bài viết)
     # =========================================================================
     if post_data.get("caption"):
